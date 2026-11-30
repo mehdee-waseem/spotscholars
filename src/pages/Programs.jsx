@@ -1,5 +1,6 @@
 import { Link, useSearchParams } from 'react-router-dom';
 import Catalogue, { useCatalogue, groupCounts } from '../components/Catalogue';
+import ErasmusMundus, { useMundus } from '../components/ErasmusMundus';
 import { FIELD_GROUPS } from '../lib/catalogueMeta';
 import PageHeader from '../components/PageHeader';
 import FilterBar from '../components/FilterBar';
@@ -97,8 +98,9 @@ function Picks() {
 export default function Programs() {
   const { data } = useCatalogue();
   const [params, setParams] = useSearchParams();
-  const view = params.get('view') === 'picks' ? 'picks' : 'all';
-  const setView = v => setParams(v === 'picks' ? { view: 'picks' } : {}, { replace: true });
+  const mundus = useMundus();
+  const view = ['picks', 'mundus'].includes(params.get('view')) ? params.get('view') : 'all';
+  const setView = v => setParams(v === 'all' ? {} : { view: v }, { replace: true });
   const total = data?.complete ? data.rows.length.toLocaleString() : '1,200+';
 
   return (
@@ -110,12 +112,12 @@ export default function Programs() {
         <FieldTiles />
 
         <div id="catalogue" className="mt-10 scroll-mt-20 flex flex-wrap gap-2 border-b border-slate-200" role="tablist">
-          {[['all', `All programmes (${total})`], ['picks', 'SpotScholars picks (with tips)']].map(([id, label]) => (
+          {[['all', `All programmes (${total})`], ['picks', 'SpotScholars picks (with tips)'], ['mundus', `Erasmus Mundus${mundus?.rows.length ? ` (${mundus.rows.length})` : ''}`]].map(([id, label]) => (
             <button key={id} role="tab" aria-selected={view === id} onClick={() => setView(id)}
               className={`-mb-px border-b-2 px-4 py-2.5 text-sm font-semibold transition ${view === id ? 'border-orange text-navy-900' : 'border-transparent text-slate-500 hover:text-navy'}`}>{label}</button>
           ))}
         </div>
-        <div className={view === "all" ? "mt-6" : "mt-14"}>{view === "all" ? <Catalogue /> : <Picks />}</div>
+        <div className={view === "picks" ? "mt-14" : "mt-6"}>{view === "all" ? <Catalogue /> : view === "picks" ? <Picks /> : <ErasmusMundus />}</div>
 
         <section className="mt-14">
           <h2 className="text-2xl font-bold">More official search engines</h2>

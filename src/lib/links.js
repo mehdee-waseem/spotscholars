@@ -13,6 +13,7 @@ export const NAV = [
   { to: '/scholarships', label: 'Scholarships' },
   { to: '/programs', label: 'Programs' },
   { to: '/universities', label: 'Universities' },
+  { to: '/erasmus', label: 'Erasmus+' },
   { to: '/guide/pakistan', label: 'Guides', match: '/guide' },
   { to: '/resources', label: 'Resources' },
   { to: '/contact', label: 'Contact' }

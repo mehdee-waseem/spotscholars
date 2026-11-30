@@ -7,10 +7,12 @@
   "scripts": {
     "dev": "vite",
     "dev:netlify": "netlify dev",
-    "prebuild": "node scripts/fetch-catalogue.mjs",
+    "prebuild": "node scripts/fetch-catalogue.mjs && node scripts/fetch-erasmus.mjs && node scripts/fetch-mundus.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "sync-catalogue": "node scripts/fetch-catalogue.mjs",
+    "sync-erasmus": "node scripts/fetch-erasmus.mjs && node scripts/fetch-mundus.mjs",
+    "sync-mundus-tags": "node scripts/fetch-mundus.mjs --tags",
     "test": "vitest run",
     "test:watch": "vitest"
   },

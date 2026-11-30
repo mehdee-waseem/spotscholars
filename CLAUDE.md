@@ -15,7 +15,7 @@ SpotScholars is a free website for international students (mostly from Pakistan 
 - React 18 + Vite 5 + Tailwind CSS 3, React Router 6 (single-page app)
 - Netlify: static hosting + Netlify Functions in `netlify/functions/` served at `/api/*`
 - Data: JSON files in `src/data/` (default). Optional Supabase (`supabase/schema.sql`) if `SUPABASE_URL` and `SUPABASE_SERVICE_KEY` are set.
-- Campus France "Taught in English" catalogue: `scripts/fetch-catalogue.mjs` runs as `prebuild` and writes `public/catalogue.json`.
+- Campus France "Taught in English" catalogue: `scripts/fetch-catalogue.mjs` runs as `prebuild` and writes `public/catalogue.json`. Erasmus+ calls and the Erasmus Mundus list work the same way (`fetch-erasmus.mjs`, `fetch-mundus.mjs`; see `docs/CONTENT.md`).
 - Tests: Vitest (`tests/`). Node 20+.
 
 ## Commands
