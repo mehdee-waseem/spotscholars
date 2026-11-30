@@ -6,7 +6,7 @@ import CommunityCTA from '../components/CommunityCTA';
 import { VideoEmbed } from '../components/Video';
 import { FEATURED_VIDEO } from '../data/resources';
 import { ALERTS, LINKS } from '../lib/links';
-import { Search, Arrow, Cap, Book, Building, Passport, Home as HomeIcon, Coins, Check, Flag, Briefcase, YouTube, Clock } from '../components/Icons';
+import { Search, Arrow, Cap, Book, Building, Passport, Home as HomeIcon, Coins, Check, Flag, YouTube, Clock } from '../components/Icons';
 
 const TILES = [
   { to: '/guide/pakistan', title: 'Applying from Pakistan', text: 'Études en France, PKR 30,000 fee, interview, AEG visa', Icon: Flag },
@@ -96,6 +96,27 @@ function Hero() {
         </div>
       </div>
     </section>
+  );
+}
+
+function ToolCard({ href, img, width, height, alt, title, text, points, note, children }) {
+  return (
+    <div className="card grid items-center gap-6 border-2 border-navy-100 p-6 lg:grid-cols-2">
+      <a href={href} target="_blank" rel="noreferrer">
+        <img src={img} width={width} height={height} loading="lazy" className="h-auto w-full rounded-xl" alt={alt} />
+      </a>
+      <div>
+        <h2 className="text-2xl font-extrabold">{title}</h2>
+        <p className="mt-2 text-sm leading-relaxed">{text}</p>
+        <ul className="mt-4 space-y-2 text-sm">
+          {points.map(t => (
+            <li key={t} className="flex items-start gap-2"><Check width={18} height={18} className="mt-0.5 shrink-0 text-orange" />{t}</li>
+          ))}
+        </ul>
+        <div className="mt-5 flex flex-wrap gap-3">{children}</div>
+        {note && <p className="mt-3 text-xs text-slate-500">{note}</p>}
+      </div>
+    </div>
   );
 }
 
@@ -208,39 +229,23 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="container-x mt-16">
-        <a href={LINKS.kaamdhoondo} target="_blank" rel="noreferrer"
-           className="card group flex flex-col items-start gap-4 border-2 border-navy-100 p-6 transition hover:border-orange sm:flex-row sm:items-center">
-          <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-navy text-white group-hover:bg-orange"><Briefcase /></span>
-          <span className="flex-1">
-            <span className="block font-display text-lg font-bold text-navy-900">Already in Europe? Find an internship on KaamDhoondo</span>
-            <span className="text-sm text-slate-500">Our sister platform for European internships in software engineering, IoT security and smart mobility.</span>
-          </span>
-          <span className="btn-primary">Open KaamDhoondo <Arrow width={18} height={18} /></span>
-        </a>
-      </section>
-
-      <section className="container-x mt-8">
-        <div className="card grid items-center gap-6 border-2 border-navy-100 p-6 lg:grid-cols-2">
-          <a href={LINKS.balteeRecords} target="_blank" rel="noreferrer">
-            <img src="/baltee-records.webp" width="2000" height="1222" loading="lazy" className="h-auto w-full rounded-xl"
-                 alt="Baltee Records window: screen preview, record button, microphone, system sound and voice settings" />
-          </a>
-          <div>
-            <h2 className="text-2xl font-extrabold">Baltee Records: our free screen recorder</h2>
-            <p className="mt-2 text-sm leading-relaxed">Record your lessons, presentations and project demos on Windows, with a clear voice.</p>
-            <ul className="mt-4 space-y-2 text-sm">
-              {['Records your screen, your microphone and the PC sound', 'Zoom that follows your mouse', 'Export in 1080p or 4K', 'Free and open source'].map(t => (
-                <li key={t} className="flex items-start gap-2"><Check width={18} height={18} className="mt-0.5 shrink-0 text-orange" />{t}</li>
-              ))}
-            </ul>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <a href={LINKS.balteeRecordsDownload} target="_blank" rel="noreferrer" className="btn-primary">Download for Windows</a>
-              <a href={LINKS.balteeRecords} target="_blank" rel="noreferrer" className="btn-ghost">See it on GitHub</a>
-            </div>
-            <p className="mt-3 text-xs text-slate-500">Windows only, about 137 MB. The app is not code-signed yet, so Windows may show a warning: click More info, then Run anyway.</p>
-          </div>
-        </div>
+      <section className="container-x mt-16 space-y-8">
+        <ToolCard href={LINKS.kaamdhoondo} img="/kaamdhoondo.webp" width="1630" height="996"
+                  alt="KaamDhoondo page: internship list with filters by country, skill and platform"
+                  title="KaamDhoondo: find an internship in Europe"
+                  text="Our sister platform for internships in software engineering, IoT security and smart mobility."
+                  points={['Internships from about 20 European countries', 'Filter by country, skill and platform', 'Lists of research labs and companies', 'A link to apply on each offer']}>
+          <a href={LINKS.kaamdhoondo} target="_blank" rel="noreferrer" className="btn-primary">Open KaamDhoondo <Arrow width={18} height={18} /></a>
+        </ToolCard>
+        <ToolCard href={LINKS.balteeRecords} img="/baltee-records.webp" width="2000" height="1222"
+                  alt="Baltee Records window: screen preview, record button, microphone, system sound and voice settings"
+                  title="Baltee Records: our free screen recorder"
+                  text="Record your lessons, presentations and project demos on Windows, with a clear voice."
+                  points={['Records your screen, your microphone and the PC sound', 'Zoom that follows your mouse', 'Export in 1080p or 4K', 'Free and open source']}
+                  note="Windows only, about 137 MB. The app is not code-signed yet, so Windows may show a warning: click More info, then Run anyway.">
+          <a href={LINKS.balteeRecordsDownload} target="_blank" rel="noreferrer" className="btn-primary">Download for Windows</a>
+          <a href={LINKS.balteeRecords} target="_blank" rel="noreferrer" className="btn-ghost">See it on GitHub</a>
+        </ToolCard>
       </section>
 
       <CommunityCTA />
