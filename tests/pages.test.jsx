@@ -73,6 +73,13 @@ describe('pages', () => {
     expect(html).toContain(`href="${LINKS.balteeRecordsDownload}"`);
   });
 
+  it('shows KaamDhoondo on the home page, with its image and link', () => {
+    const html = render('/', '/', <Home />);
+    expect(html).toContain('src="/kaamdhoondo.webp"');
+    expect(existsSync('public/kaamdhoondo.webp')).toBe(true);
+    expect(html).toContain('Open KaamDhoondo');
+  });
+
   it('keeps search filters from the URL', () => {
     const html = render('/scholarships?q=eiffel', '/scholarships', <Scholarships />);
     expect(html).toContain('value="eiffel"');
