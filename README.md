@@ -10,7 +10,7 @@
 
 ## 1. What it is
 
-**The problem.** Students from Pakistan and South Asia who want to study in France find the information scattered across dozens of sites, many of them in French: the Campus France procedure, scholarships on separate portals, a catalogue of ~1,300 English-taught programmes that is hard to search, and visa, housing and cost rules spread over several official pages. The SpotScholars community (WhatsApp, YouTube, Instagram) gets the same questions again and again.
+**The problem.** Students from Pakistan and South Asia who want to study in France find the information scattered across dozens of sites, many of them in French: the Campus France procedure, scholarships on separate portals, a catalogue of ~1,200 English-taught programmes that is hard to search, and visa, housing and cost rules spread over several official pages. The SpotScholars community (WhatsApp, YouTube, Instagram) gets the same questions again and again.
 
 **Who it's for.**
 - **Students** planning a Bachelor, Master or PhD in France, mainly from Pakistan and South Asia, often reading on a phone in their second language.
@@ -37,7 +37,7 @@
 | --- | --- | --- |
 | Home | `/` | Search, the "two roads" admissions explainer, journey steps, featured scholarships, deadline countdown banner, FAQ |
 | Scholarships | `/scholarships` | 27 scholarships, searchable, filter by type and level |
-| Programs | `/programs` | Full Campus France catalogue (~1,300 programmes, refreshed at every deploy) + 149 hand-picked programmes with tips |
+| Programs | `/programs` | Full Campus France catalogue (~1,200 programmes, refreshed at every deploy) + 195 hand-picked programmes with tips |
 | Universities | `/universities` | 83 curated institutions + searchable list of all 369 Campus France Forum institutions |
 | Guides | `/guide/pakistan`, `/guide/admissions`, `/guide/costs`, `/guide/visa`, `/guide/housing`, `/guide/arrival` | Six step-by-step guides |
 | Resources | `/resources` | 100+ official links in 11 groups, YouTube session and video guides |
@@ -69,7 +69,7 @@ That's all you need: with no database, the site uses the JSON files in `src/data
 
 | Task | Command |
 | --- | --- |
-| Run the tests (77 tests) | `npm test` |
+| Run the tests (84 tests) | `npm test` |
 | Tests in watch mode | `npm run test:watch` |
 | Production build | `npm run build` (downloads the Campus France catalogue first) |
 | Build without the download | `npx vite build` |
@@ -96,7 +96,7 @@ flowchart LR
     F -->|"only if SUPABASE_URL is set"| S[("Supabase<br/>optional, off today")]
     F -->|"default"| J["src/data/*.json"]
     B -.->|"if the API can't be reached"| J
-    B -->|"Programs page"| C["public/catalogue.json<br/>1,311 programmes"]
+    B -->|"Programs page"| C["public/catalogue.json<br/>1,228 programmes"]
     C -.->|"if the saved copy is incomplete"| L["GET /api/catalogue<br/>live from Campus France"]
 ```
 
@@ -125,10 +125,10 @@ flowchart LR
 
 1. Work happens on a `feature/<name>` branch, is merged into `develop`, then `develop` is merged into `main` for a release.
 2. **Every push to `main` deploys automatically.** Netlify reads `netlify.toml`: Node 20, build command `npm run build`, publish folder `dist`, functions folder `netlify/functions`.
-3. `npm run build` first runs `prebuild` → `scripts/fetch-catalogue.mjs`, which downloads the Campus France "Taught in English" catalogue (about 1,300 programmes plus each one's website, fees and length) into `public/catalogue.json`. If Campus France is down, it keeps the old file and the build carries on.
+3. `npm run build` first runs `prebuild` → `scripts/fetch-catalogue.mjs`, which downloads the Campus France "Taught in English" catalogue (about 1,200 programmes plus each one's website, fees and length) into `public/catalogue.json`. If Campus France is down, it keeps the old file and the build carries on.
 4. Vite builds the React app into `dist/`; Netlify bundles each function with esbuild.
 5. `netlify.toml` routing: `/api/*` → the functions, every other path → `index.html` (so React Router handles `/programs`, `/guide/visa`…), and files in `/assets/` are cached for a year.
-6. In parallel, GitHub Actions (`.github/workflows/ci.yml`) runs the 77 tests, a production build, and builds and starts the Docker image.
+6. In parallel, GitHub Actions (`.github/workflows/ci.yml`) runs the 84 tests, a production build, and builds and starts the Docker image.
 7. To refresh the catalogue without changing code: Netlify → Deploys → **Trigger deploy**. First-time setup, the contact-form emails and a custom domain are in [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ### API
@@ -167,7 +167,7 @@ spotscholars/
 │   │   └── CommunityCTA.jsx · Video.jsx · Icons.jsx · Loader.jsx · EmptyState.jsx
 │   ├── data/                      # ← THE CONTENT: edit these to update the site
 │   │   ├── scholarships.json      # 27 scholarships
-│   │   ├── programs.json          # 149 hand-picked programmes with tips
+│   │   ├── programs.json          # 195 hand-picked programmes with tips
 │   │   ├── universities.json      # 83 institutions
 │   │   ├── forum-members.json     # 369 Campus France Forum institutions
 │   │   ├── private-institutions.json  # private/consular schools in the catalogue
@@ -190,7 +190,7 @@ spotscholars/
 │   ├── fetch-catalogue.mjs        # runs before every build → public/catalogue.json
 │   └── seed-supabase.mjs          # copies the JSON data into Supabase (optional)
 ├── public/                        # logos, favicons, og-image, web manifest, catalogue.json
-├── tests/                         # Vitest, 77 tests: api, data, catalogue, pages
+├── tests/                         # Vitest, 84 tests: api, data, catalogue, catalogue sync, pages
 ├── supabase/schema.sql            # optional database tables
 ├── docs/                          # CONTENT.md, DEPLOY.md, SUPABASE.md
 ├── .devcontainer/devcontainer.json  # development environment
@@ -255,7 +255,7 @@ From that, the agent read the course slides, compared the repository with the re
 
 - **Speed.** A real, useful site with seven sections was live in about 90 minutes.
 - **No database needed.** The data is plain JSON that a volunteer can edit on github.com; Supabase is ready but optional, and the API falls back to the JSON if it fails.
-- **Live data.** The agent found the Campus France catalogue API and wrote a script that refreshes ~1,300 programmes at every deploy, keeping the old copy if Campus France is down.
+- **Live data.** The agent found the Campus France catalogue API and wrote a script that refreshes ~1,200 programmes at every deploy, keeping the old copy if Campus France is down.
 - **Shareable filters.** Keeping filters in the URL made the site directly useful for answering WhatsApp questions.
 
 ### What was hard (honestly)
@@ -271,8 +271,8 @@ From that, the agent read the course slides, compared the repository with the re
 
 | | |
 | --- | --- |
-| Works | All 7 sections; search and filters; 27 scholarships, 149 hand-picked + ~1,300 catalogue programmes, 83 + 369 institutions, 6 guides, 100+ links; contact form; deadline banner; `/api/health` OK |
-| Tests | 77 passing (`npm test`), run in CI on every push |
+| Works | All 7 sections; search and filters; 27 scholarships, 195 hand-picked + ~1,200 catalogue programmes, 83 + 369 institutions, 6 guides, 100+ links; contact form; deadline banner; `/api/health` OK |
+| Tests | 84 passing (`npm test`), run in CI on every push |
 | Not yet | Supabase isn't switched on (data comes from JSON); there are no analytics, so I don't know how many students use it yet; the guides are English-only |
 
 **Next steps, in order:**
