@@ -1,5 +1,6 @@
 // Smoke test: every page renders without crashing, with the navbar and footer.
 // Rendered to HTML on the server (no browser needed), at a real URL so routing works.
+import { existsSync } from 'node:fs';
 import { describe, it, expect, beforeAll, afterAll, vi } from 'vitest';
 import { renderToString } from 'react-dom/server';
 import { MemoryRouter, Routes, Route } from 'react-router-dom';
@@ -14,7 +15,7 @@ import Guide from '../src/pages/Guide.jsx';
 import Resources from '../src/pages/Resources.jsx';
 import Contact from '../src/pages/Contact.jsx';
 import NotFound from '../src/pages/NotFound.jsx';
-import { GUIDE_NAV } from '../src/lib/links.js';
+import { GUIDE_NAV, LINKS } from '../src/lib/links.js';
 
 const render = (url, path, element) =>
   renderToString(
@@ -63,6 +64,13 @@ describe('pages', () => {
   it('shows the guide title for /guide/visa', () => {
     const html = render('/guide/visa', '/guide/:slug', <Guide />);
     expect(html.toLowerCase()).toContain('visa');
+  });
+
+  it('shows Baltee Records on the home page, with its image and download', () => {
+    const html = render('/', '/', <Home />);
+    expect(html).toContain('src="/baltee-records.webp"');
+    expect(existsSync('public/baltee-records.webp')).toBe(true);
+    expect(html).toContain(`href="${LINKS.balteeRecordsDownload}"`);
   });
 
   it('keeps search filters from the URL', () => {
