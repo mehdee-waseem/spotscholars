@@ -9,8 +9,8 @@
   ],
   "funding": "Fully funded",
   "amount": "Tuition, monthly living allowance, return air ticket, visa and Études en France fee waiver, social security, priority CROUS housing, free French classes before departure",
-  "deadline": "18 November 2026 (Études en France closing date) — late applications are not accepted",
-  "deadlineDate": "2026-11-18",
+  "deadline": "15 December 2026 (extended Études en France closing date) — late applications are not accepted",
+  "deadlineDate": "2026-12-15",
   "countries": "Pakistan — age 28 or under, 4-year Bachelor's with CGPA 3.0/4.0+, graduated within the last 2 years",
   "description": "Five climate-related Master's programmes for Pakistani students: Process & Bioprocess Engineering (IMT Atlantique, Nantes), Biorefinery & Biomaterials (Grenoble INP-Pagora), MAFEN agriculture & food (Avignon), One-Health Emerge (ONIRIS) and International Economics (Lille). Apply through Études en France; for IMT Atlantique and Pagora you must ALSO apply on the school's own platform.",
   "tips": "Selection looks at grades, a consistent statement of purpose and English. A link between your Pakistani university and the French one helps. Women and applicants from all provinces are encouraged.",
@@ -41,7 +41,7 @@
    },
    {
     "label": "Université de Lille — Eiffel",
-    "url": "https://international.univ-lille.fr/en/bourses-dexcellence/eiffel/"
+    "url": "https://international.univ-lille.fr/en/"
    },
    {
     "label": "Bordeaux INP — Eiffel",
@@ -50,10 +50,6 @@
    {
     "label": "Toulouse School of Management — Eiffel",
     "url": "https://tsm-education.fr/en/international/eiffel-scholarship"
-   },
-   {
-    "label": "UPHF — apply for Eiffel with UPHF",
-    "url": "https://www.uphf.fr/en/apply-eiffel-excellence-program-uphf"
    },
    {
     "label": "UPHF — Eiffel 2026 laureate rules (PDF)",
@@ -166,11 +162,11 @@
   ],
   "funding": "Fully funded",
   "amount": "€10,000 per year during the Master's years, then a funded doctoral contract",
-  "deadline": "Usually early January",
+  "deadline": "14 December 2026 (September 2027 entry)",
   "countries": "International students",
   "description": "Five-year integrated Master's + PhD tracks at PSL for students aiming at research careers.",
   "tips": "Contact a potential supervisor in the PSL lab you're interested in before applying.",
-  "link": "https://psl.eu/en/education/find-your-curriculum/psl-phd-tracks",
+  "link": "https://www.psl.eu/en/education/choose-your-program/psl-phd-tracks-en/",
   "featured": false
  },
  {
@@ -226,7 +222,7 @@
   "links": [
    {
     "label": "UGA — IDEX Master scholarships call",
-    "url": "https://www.univ-grenoble-alpes.fr/universite/ambition-et-strategie/l-initiative-d-excellence-idex/les-appels-a-projets/call-for-applications-idex-master-scholarships-for-the-2024-2025-academic-year-1184934.kjsp"
+    "url": "https://international.univ-grenoble-alpes.fr/actualites/a-la-une/appels-a-candidatures-bourses-de-master-idex-pour-l-annee-universitaire-2026-2027-1545489.kjsp"
    },
    {
     "label": "UGA — scholarships & financial aid",
@@ -302,11 +298,11 @@
   ],
   "funding": "Partial",
   "amount": "€1,000 per month for 10 months (Master 2)",
-  "deadline": "Usually February",
+  "deadline": "Suspended — no call open (checked 30 November 2026)",
   "countries": "International students",
   "description": "Scholarships for the second year of the Mathematics Master's in Nice.",
   "tips": "For students with a strong maths background.",
-  "link": "https://math.unice.fr/departement/bourses-de-master-master-scholarships.html",
+  "link": "https://math.univ-cotedazur.fr/departement/bourses-de-master-master-scholarships",
   "featured": false
  },
  {
@@ -428,7 +424,7 @@
    },
    {
     "label": "Strasbourg — registration fees",
-    "url": "https://www.unistra.fr/formation/admission-inscription-et-scolarite/inscription-a-luniversite/droits-dinscription"
+    "url": "https://www.unistra.fr/fr/droits-dinscription"
    }
   ]
  },
@@ -485,12 +481,12 @@
   "countries": "International students",
   "description": "Excellence scholarships from Grenoble's Persyval-Lab LabEx for students in its partner Master's programmes.",
   "tips": "Strong grades in CS or applied maths are key.",
-  "link": "https://persyval-lab.org/en/master-scholarship",
+  "link": "https://persyval.univ-grenoble-alpes.fr/bourses-master",
   "featured": false,
   "links": [
    {
-    "label": "Call for applications (Grenoble INP)",
-    "url": "https://www.grenoble-inp.fr/fr/l-institut/appel-a-candidature-pour-les-bourses-d-excellence-persyval-lab"
+    "label": "All Persyval-Lab calls",
+    "url": "https://persyval.univ-grenoble-alpes.fr/labex/tous-appels"
    }
   ]
  },
@@ -553,11 +549,11 @@
   ],
   "funding": "Partial",
   "amount": "Mobility grant for Master's students in Paris-region institutions",
-  "deadline": "Yearly call",
+  "deadline": "No open call found (checked 30 November 2026)",
   "countries": "Students enrolled in Île-de-France institutions",
   "description": "A regional call funding mobility for Master's students in the Paris region.",
   "tips": "Check eligibility for international students on the call page.",
-  "link": "https://www.iledefrance.fr/aides-et-appels-a-projets/appel-projets-bourses-mobilite-ile-de-france-etudiants-master-2024-2025",
+  "link": "https://www.iledefrance.fr/toutes-les-actualites/enseignement-superieur-toutes-les-aides-pour-les-etudiants-franciliens",
   "featured": false
  },
  {

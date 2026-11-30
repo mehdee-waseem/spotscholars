@@ -30,8 +30,8 @@ export const GUIDE_NAV = [
 // Time-sensitive alerts on the home page. They hide automatically after `until`.
 export const ALERTS = [
   {
-    until: '2026-11-18',
-    text: 'Études en France and France Excellence Pakistan – Climate Change scholarship close on 18 November 2026.',
+    until: '2026-12-15',
+    text: 'Deadline extended: Études en France (Pakistan) and the France Excellence Pakistan – Climate Change scholarship now close on 15 December 2026.',
     to: '/scholarships?q=climate',
     cta: 'See the scholarship'
   }

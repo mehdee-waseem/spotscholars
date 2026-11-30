@@ -51,7 +51,7 @@ const FAQ = [
   { q: 'Why can\'t I find my programme on Études en France?', a: 'Because many programmes — especially engineering schools, business schools, Erasmus Mundus and English-taught Master\'s — recruit directly. You apply on their website, then do the Campus France "pre-consular" step after admission.' },
   { q: 'How much money do I need?', a: 'Plan for tuition (about €2,900–€3,950 a year at public universities for non-EU students), plus living costs of roughly €700–€1,100 a month outside Paris. The visa requires proof of funds.' },
   { q: 'Can I work while studying?', a: 'Yes, up to 964 hours a year (about 20 hours a week) on a student visa.' },
-  { q: 'How many programmes can I apply to on Études en France?', a: 'Up to 7 Master\'s programmes or 3 Bachelor\'s programmes in one application. Your choices lock at the deadline (18 November for 2026–27 in Pakistan).' },
+  { q: 'How many programmes can I apply to on Études en France?', a: 'Up to 7 Master\'s programmes or 3 Bachelor\'s programmes in one application. Your choices lock at the deadline (extended to 15 December 2026 in Pakistan).' },
   { q: 'How much does Campus France cost in Pakistan?', a: 'PKR 30,000, non-refundable, paid only after you receive the payment request. French Government scholarship and Erasmus Mundus holders are exempt.' },
   { q: 'How much money do I need to show for the visa?', a: 'The French Consulate in Pakistan asks for at least €877.50 per month, shown with 6 months of bank statements, a sponsor\'s affidavit or a scholarship letter.' }
 ];

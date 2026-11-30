@@ -72,7 +72,7 @@
    {
     "name": "École Polytechnique — online application",
     "text": "Graduate Degree applications.",
-    "url": "https://candidatures.polytechnique.fr/candidatures/logincandidature/index.php?cursus=MI"
+    "url": "https://candidatures.polytechnique.fr/"
    },
    {
     "name": "Université d'Orléans — apply via Mon Master",
@@ -160,7 +160,7 @@
    {
     "name": "CNRS — job offers",
     "text": "Research jobs and PhD contracts.",
-    "url": "https://emploi.cnrs.fr/Offres.aspx"
+    "url": "https://emploi.cnrs.fr/"
    },
    {
     "name": "INRAE — understanding a PhD in France",
@@ -200,7 +200,7 @@
    {
     "name": "PSL — UROP undergraduate research internships",
     "text": "Research internships from Bachelor level.",
-    "url": "https://psl.eu/en/education/keys-academic-success/urop-internships-research-experience-undergraduate-level"
+    "url": "https://www.psl.eu/en/education/build-your-curriculum/urop-research-internships/"
    }
   ],
   "merge": true
@@ -374,9 +374,9 @@
     "url": "https://www.francealumni.fr/en/"
    },
    {
-    "name": "France Alumni — partner companies",
-    "text": "Companies recruiting alumni.",
-    "url": "https://www.francealumni.fr/en/partners/companies"
+    "name": "France Alumni — job offers",
+    "text": "Jobs for graduates of French universities.",
+    "url": "https://www.francealumni.fr/en/career/career-opportunities/job-offers-20410"
    },
    {
     "name": "France Alumni — French or English CV?",
@@ -396,7 +396,7 @@
    {
     "name": "Service-Public — can a non-EU student work?",
     "text": "Your personal situation.",
-    "url": "https://www.service-public.fr/particuliers/vosdroits/F2713/personnalisation/resultat?lang=&quest0=1&quest1=1&quest="
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713"
    },
    {
     "name": "Jobaviz (CROUS student jobs)",
@@ -444,11 +444,6 @@
     "url": "https://mon-vie-via.businessfrance.fr/en"
    },
    {
-    "name": "Première Expérience Défense",
-    "text": "Internships in the French defence sector.",
-    "url": "https://stages.defense.gouv.fr/"
-   },
-   {
     "name": "Piktalent — internships in France",
     "text": "Eligibility and rules.",
     "url": "https://piktalent.com/countries/france/eligibility-and-guidelines/"
@@ -486,7 +481,7 @@
    {
     "name": "Junior-Entreprises",
     "text": "Student consulting companies.",
-    "url": "https://junior-entreprises.com/etudiants/"
+    "url": "https://junior-entreprises.com/"
    },
    {
     "name": "La French Tech",
@@ -712,9 +707,9 @@
     "url": "https://www.schengenvisainfo.com/sponsorship-letter/"
    },
    {
-    "name": "Campus France Pakistan — types of visas",
-    "text": "Every French visa type.",
-    "url": "https://www.pakistan.campusfrance.org/the-different-types-of-visas"
+    "name": "Campus France Pakistan — long-stay student visa",
+    "text": "How to apply for the student visa.",
+    "url": "https://www.pakistan.campusfrance.org/apply-to-long-stay-french-student-visa"
    },
    {
     "name": "French visa process for Pakistani students (blog)",
@@ -883,7 +878,7 @@
    {
     "name": "IBM SkillsBuild",
     "text": "Free certificates in AI and tech.",
-    "url": "https://skillsbuild.org/events/generative-ai-agent"
+    "url": "https://skillsbuild.org/university/students"
    },
    {
     "name": "EU Digital Skills & Jobs platform",
