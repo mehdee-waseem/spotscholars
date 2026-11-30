@@ -5,17 +5,15 @@
 // If Campus France can't be reached, the existing file is kept and the build continues.
 // Source: https://taughtie.campusfrance.org/tiesearch/#/catalog
 import { readFile, writeFile } from 'node:fs/promises';
+import { clean, cleanUrl, toRows } from '../netlify/functions/_catalogue.js';
+
+// Programme pages that moved: Campus France still lists the old address.
+const MOVED = JSON.parse(await readFile(new URL('./moved-links.json', import.meta.url), 'utf8'));
 
 const API = 'https://tie-api.campusfrance.org';
 const OUT = new URL('../public/catalogue.json', import.meta.url);
 const CONCURRENCY = 6;
 const TIMEOUT_MS = 20000;
-
-const clean = s => String(s || '')
-  .replace(/<[^>]+>/g, ' ')
-  .replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/&#0?39;/g, "'").replace(/&quot;/g, '"')
-  .replace(/\s+/g, ' ')
-  .trim();
 
 async function getJson(url) {
   const ctrl = new AbortController();
@@ -27,6 +25,44 @@ async function getJson(url) {
   } finally {
     clearTimeout(t);
   }
+}
+
+// A programme page is dead if it is gone (404/410), says "Formation introuvable", or its
+// domain no longer exists. Blocks (403), timeouts and server errors may be temporary: keep those.
+async function isDead(url) {
+  try {
+    const res = await fetch(url, { signal: AbortSignal.timeout(10000), headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36' } });
+    if (res.status === 404 || res.status === 410) return true;
+    return /<title>[^<]*introuvable/i.test(await res.text());
+  } catch (e) {
+    return e.cause?.code === 'ENOTFOUND';
+  }
+}
+
+// Replaces dead programme pages with the school's home page (or no link if that is dead too).
+// Works host by host, two requests at a time, so no school's server is flooded.
+async function fixDeadLinks(details) {
+  const verdict = {};
+  const check = url => (verdict[url] ??= isDead(url));
+  const hosts = {};
+  for (const d of Object.values(details)) if (d.url) (hosts[new URL(d.url).host] ??= []).push(d);
+  const queues = Object.values(hosts);
+  let i = 0, dead = 0;
+  await Promise.all(Array.from({ length: 40 }, async () => {
+    while (i < queues.length) {
+      const q = queues[i++];
+      await Promise.all([0, 1].map(async () => {
+        while (q.length) {
+          const d = q.pop();
+          if (!(await check(d.url))) continue;
+          dead++;
+          const home = d.website && new URL(d.website).origin + '/';
+          d.url = home && !(await check(home)) ? home : '';
+        }
+      }));
+    }
+  }));
+  console.log(`${dead} programme pages are dead; linked to the school's home page instead.`);
 }
 
 async function main() {
@@ -42,8 +78,10 @@ async function main() {
       try {
         const d = await getJson(`${API}/sgetprogram/${id}`);
         const p = d.program || d;
+        const url = cleanUrl(p.webdiploma || p.website);
         details[id] = {
-          url: p.webdiploma || p.website || '',
+          url: MOVED[url] || url,
+          website: cleanUrl(p.website),
           fee: clean(p.fee).slice(0, 90),
           length: clean(p.lengthProgram).slice(0, 40)
         };
@@ -54,16 +92,8 @@ async function main() {
   }
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
-  const insts = [], index = {};
-  const rows = list.map(p => {
-    const key = `${p.institutionLabel}|${p.institutionCity}|${p.regionId}`;
-    if (!(key in index)) { index[key] = insts.length; insts.push([clean(p.institutionLabel), clean(p.institutionCity), p.regionId]); }
-    const d = details[p.programId] || {};
-    const fields = String(p.domainListid || '').split(',').filter(Boolean).map(x => Number(x) / 10000).join('.');
-    return [p.programId, clean(p.programLabel), index[key], p.levelObtainedId, fields, d.url || '', d.fee || '', d.length || '', p.diplomaIsNational ? 1 : 0, p.hasNatfee === 1 ? 1 : 0, p.taughtenAll ? 1 : 0];
-  });
-
-  // Row: [id, title, institution index, level, fields, url, fee, length, national diploma, national fees, 100% English]
+  await fixDeadLinks(details);
+  const { insts, rows } = toRows(list, details);
   const out = { source: 'Campus France — Taught in English catalogue', updated: new Date().toISOString().slice(0, 10), complete: true, count: rows.length, insts, rows };
   await writeFile(OUT, JSON.stringify(out));
   console.log(`Saved ${rows.length} programmes from ${insts.length} institutions (${failed} details unavailable).`);

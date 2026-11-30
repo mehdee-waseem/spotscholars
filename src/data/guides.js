@@ -30,8 +30,8 @@ export const GUIDES = {
             head: ['Step', 'Date'],
             rows: [
               ['Applications open', '1 October 2026'],
-              ['Application deadline (programme cart locks)', '18 November 2026'],
-              ['Fee payment deadline', '30 November 2026'],
+              ['Application deadline (extended)', '15 December 2026'],
+              ['Fee payment deadline', '20 December 2026'],
               ['Campus France Pakistan review + interview', 'December 2026 – March 2027'],
               ['Universities review your file', 'March – April 2027'],
               ['University results on the platform', 'By 30 April 2027'],
@@ -39,7 +39,7 @@ export const GUIDES = {
               ['Visa appointment at AEG', 'As soon as you have your EEF certificate']
             ]
           } },
-          { note: 'After 18 November you cannot change your programme choices. Strict deadlines — late files are rejected.' }
+          { note: 'Campus France Pakistan moved the deadline from 18 November to 15 December 2026. Submit early: after the deadline you cannot change your programme choices, and late files are rejected.' }
         ]
       },
       {
@@ -186,7 +186,7 @@ export const GUIDES = {
         blocks: [
           { list: [
             'September–October: shortlist programmes and scholarships, take IELTS.',
-            'October–mid-November: Études en France applications (deadline 18 November for 2026–27 in Pakistan).',
+            'October–mid-December: Études en France applications (deadline extended to 15 December 2026 in Pakistan).',
             'November–January: direct applications, Eiffel nominations, Erasmus Mundus deadlines.',
             'February–April: interviews and results.',
             'May–July: confirm, Campus France procedure, visa, housing.',
