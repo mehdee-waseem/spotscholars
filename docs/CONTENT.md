@@ -111,4 +111,22 @@ The "All programmes" tab on `/programs` shows the complete Campus France catalog
 - `scripts/fetch-catalogue.mjs` downloads it and saves `public/catalogue.json`. It runs automatically before every build (`prebuild`), so **every Netlify deploy refreshes it** — nothing to edit by hand.
 - To refresh without code changes: Netlify → Deploys → **Trigger deploy**.
 - If Campus France is unreachable during a build, the old file is kept, and the page falls back to the live list via `/api/catalogue`.
+- The "Erasmus Mundus" tab shows the official EACEA catalogue, saved in `public/erasmus-mundus.json`. The list is refreshed at every build, and new programmes get their details (summary, universities, countries, EU funding dates) from the official Erasmus+ project database. Subjects and lengths, and a full refresh of the details, come with `npm run sync-mundus-tags` (about 10 minutes): run it once a year, in autumn, then commit the file.
 - The "SpotScholars picks" tab is your hand-curated `src/data/programs.json`, with notes and tips.
+
+## Erasmus+ calls — automatic
+
+`/erasmus` lists calls that a person can join. Nothing to edit by hand.
+
+| Source | What | Read how |
+| --- | --- | --- |
+| SALTO European Training Calendar (official) | training courses, study visits | search form, by deadline (page links are closed to robots) |
+| European Youth Portal (official) | European Solidarity Corps volunteering | public search API |
+| Youth Works Hub | youth exchanges and training courses | public pages only (its API is closed to robots); facts + link |
+| Telegram public channels | calls for one country | public previews; facts + link |
+
+- `/api/erasmus` reads them again every 6 hours. Closed calls disappear by themselves. The build also saves a copy, shown first and used if a source is down.
+- Left out on purpose (`forPeople` in `netlify/functions/_erasmus.js`): online events and everything for organisations (partner search, project writing, staff meetings, mentors).
+- Add a Telegram channel: one line in `CHANNELS` in `netlify/functions/_erasmus.js` (it must have a public preview at `t.me/s/<name>`), and in `MORE` in `src/lib/erasmus.js`.
+- Only linked, never copied: erasmus-projects.com, erasmusprojects.org, erasmuser.com, finderasmus.eu (they do not allow it), Instagram and WhatsApp.
+- No personal emails or phone numbers are shown.
