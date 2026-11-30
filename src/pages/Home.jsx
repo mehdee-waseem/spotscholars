@@ -220,6 +220,29 @@ export default function Home() {
         </a>
       </section>
 
+      <section className="container-x mt-8">
+        <div className="card grid items-center gap-6 border-2 border-navy-100 p-6 lg:grid-cols-2">
+          <a href={LINKS.balteeRecords} target="_blank" rel="noreferrer">
+            <img src="/baltee-records.webp" width="2000" height="1222" loading="lazy" className="h-auto w-full rounded-xl"
+                 alt="Baltee Records window: screen preview, record button, microphone, system sound and voice settings" />
+          </a>
+          <div>
+            <h2 className="text-2xl font-extrabold">Baltee Records: our free screen recorder</h2>
+            <p className="mt-2 text-sm leading-relaxed">Record your lessons, presentations and project demos on Windows, with a clear voice.</p>
+            <ul className="mt-4 space-y-2 text-sm">
+              {['Records your screen, your microphone and the PC sound', 'Zoom that follows your mouse', 'Export in 1080p or 4K', 'Free and open source'].map(t => (
+                <li key={t} className="flex items-start gap-2"><Check width={18} height={18} className="mt-0.5 shrink-0 text-orange" />{t}</li>
+              ))}
+            </ul>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <a href={LINKS.balteeRecordsDownload} target="_blank" rel="noreferrer" className="btn-primary">Download for Windows</a>
+              <a href={LINKS.balteeRecords} target="_blank" rel="noreferrer" className="btn-ghost">See it on GitHub</a>
+            </div>
+            <p className="mt-3 text-xs text-slate-500">Windows only, about 137 MB. The app is not code-signed yet, so Windows may show a warning: click More info, then Run anyway.</p>
+          </div>
+        </div>
+      </section>
+
       <CommunityCTA />
     </>
   );

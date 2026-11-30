@@ -40,6 +40,7 @@ export default function Footer() {
             <li><Link to="/resources" className="hover:text-orange">Resources & videos</Link></li>
             <li><Link to="/contact" className="hover:text-orange">Contact</Link></li>
             <li><a href={LINKS.kaamdhoondo} target="_blank" rel="noreferrer" className="hover:text-orange">KaamDhoondo — internships ↗</a></li>
+            <li><a href={LINKS.balteeRecords} target="_blank" rel="noreferrer" className="hover:text-orange">Baltee Records — screen recorder ↗</a></li>
           </ul>
         </div>
         <div>

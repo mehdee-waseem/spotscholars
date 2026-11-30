@@ -6,6 +6,8 @@ export const LINKS = {
   facebookGroup: 'https://www.facebook.com/groups/1608483306030594/',
   linktree: 'https://linktr.ee/spotscholars',
   kaamdhoondo: 'https://kamdhondho.netlify.app/',
+  balteeRecords: 'https://github.com/mehdee-waseem/baltee-records',
+  balteeRecordsDownload: 'https://github.com/mehdee-waseem/baltee-records/releases/latest',
   email: 'spotscholars@gmail.com'
 };
 
