@@ -17,17 +17,27 @@ const TOGGLES = [
 ];
 let cache = null;
 
+// The live list decides which programmes exist; the saved copy adds website, fee and length.
+export function mergeLive(saved, live) {
+  if (!live?.rows?.length) return saved;
+  const details = new Map((saved?.rows || []).map(r => [r[0], r]));
+  return {
+    ...live,
+    rows: live.rows.map(r => {
+      const old = details.get(r[0]);
+      return old ? [...r.slice(0, 5), ...old.slice(5, 8), ...r.slice(8)] : r;
+    })
+  };
+}
+
 async function loadCatalogue() {
   if (cache) return cache;
-  let data = null;
-  try { data = await (await fetch('/catalogue.json')).json(); } catch {}
-  if (!data?.complete) {
-    try {
-      const res = await fetch('/api/catalogue');
-      const live = await res.json();
-      if (live?.rows?.length) data = live;
-    } catch {}
-  }
+  const getJson = (url, options) => fetch(url, options).then(res => res.json()).catch(() => null);
+  const [saved, live] = await Promise.all([
+    getJson('/catalogue.json'),
+    getJson('/api/catalogue', { signal: AbortSignal.timeout(8000) })
+  ]);
+  const data = mergeLive(saved, live);
   if (!data) return null;
   const rows = data.rows.map(([id, title, inst, level, fields, url, fee, length, national, natfee, english]) => {
     const [school, city, region] = data.insts[inst] || ['', '', 0];
@@ -173,7 +183,7 @@ export default function Catalogue() {
               </p>
               {r.fee && !/^https?:/.test(r.fee) && <p className="mt-1.5 text-sm"><span className="font-semibold text-navy-900">Fees: </span>{r.fee}{r.fee.length >= 88 ? '…' : ''}</p>}
               <div className="mt-3 flex flex-wrap gap-2">
-                {r.url && <a href={r.url} target="_blank" rel="noreferrer" className="btn-navy px-4 py-2">Programme website <External width={15} height={15} /></a>}
+                {r.url && <a href={r.url} target="_blank" rel="noreferrer" className="btn-navy px-4 py-2">{new URL(r.url).pathname === '/' ? 'School website' : 'Programme website'} <External width={15} height={15} /></a>}
                 <a href={campusFranceUrl(r.id)} target="_blank" rel="noreferrer" className="btn-ghost px-4 py-2">Full details on Campus France <External width={15} height={15} /></a>
               </div>
             </li>

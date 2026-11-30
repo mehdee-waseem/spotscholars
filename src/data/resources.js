@@ -42,7 +42,7 @@ const BASE_GROUPS = [
       { name: 'Campus France Pakistan on Instagram', text: 'Announcements and reels.', url: 'https://instagram.com/campusfrancepakistan' },
       { name: 'Campus France Pakistan on Facebook', text: 'Events and webinars.', url: 'https://www.facebook.com/CampusFrancePakistan/' },
       { name: 'Pakistani Students in France (PSF) — Facebook group', text: 'Ask questions and meet students already in France.', url: 'https://www.facebook.com/groups/1608483306030594/' },
-      { name: 'France Alumni Pakistan', text: 'Network of Pakistani graduates from France.', url: 'https://www.francealumni.fr/en/position/pakistan/' }
+      { name: 'France Alumni Pakistan', text: 'Network of Pakistani graduates from France.', url: 'https://www.francealumni.fr/en' }
     ]
   },
   {
@@ -52,7 +52,7 @@ const BASE_GROUPS = [
       { name: 'AEG — French visa appointments (Islamabad)', text: 'Book your student visa appointment.', url: 'https://frenchvisa.aeg.com.pk/' },
       { name: 'AEG — French visa information', text: 'Current documents list.', url: 'https://aeg.com.pk/french-visa/' },
       { name: 'France-Visas', text: 'Official visa application form.', url: 'https://france-visas.gouv.fr/en/web/france-visas/demande-de-visa' },
-      { name: 'French Embassy in Pakistan — visas', text: 'Visa information from the Embassy.', url: 'https://pk.ambafrance.org/Applying-for-a-French-visa-in-Pakistan' },
+      { name: 'French Embassy in Pakistan — visas', text: 'Visa information from the Embassy.', url: 'https://pk.diplomatie.gouv.fr/en/applying-for-a-visa' },
       { name: 'ANEF — validate your VLS-TS', text: 'Validate your visa online within 3 months of arrival.', url: 'https://administration-etrangers-en-france.interieur.gouv.fr/' }
     ]
   },
@@ -90,7 +90,7 @@ const BASE_GROUPS = [
       { name: 'INSA Group', text: 'Applied-science engineering schools (Lyon, Toulouse, Rennes, Rouen, Strasbourg…).', url: 'https://www.groupe-insa.fr/en/education/courses-taught-english' },
       { name: 'IMT Atlantique MSc programmes', text: 'Institut Mines-Télécom — digital, energy, industry.', url: 'https://www.imt-atlantique.fr/en/study/msc' },
       { name: 'FNEGE', text: 'Management and business education in France.', url: 'https://www.fnege.org/' },
-      { name: 'FSMP — map of maths Master\'s in Paris', text: 'Paris Graduate School of Mathematical Sciences.', url: 'https://applications.sciencesmaths-paris.fr/fr/carte-des-masters-1035.htm' }
+      { name: 'FSMP — map of maths Master\'s in Paris', text: 'Paris Graduate School of Mathematical Sciences.', url: 'https://sciencesmaths-paris.fr/en/our-programs/master' }
     ]
   },
   {
@@ -207,13 +207,8 @@ export const VIDEO_CHANNELS = [
   { name: 'Desi in France', handle: '@desiinfrancevlogs', text: 'Life in France and the Campus France process from a South Asian student.', url: 'https://www.youtube.com/@desiinfrancevlogs' },
   { name: 'Educational Hub', handle: '@Educationalhub1045', text: 'Screen-recorded scholarship applications (Ampère, SMARTS-UP and more).', url: 'https://www.youtube.com/@Educationalhub1045' },
   { name: 'Mein Muhammad Perwaiz', handle: '@meinmuhammadperwaiz', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@meinmuhammadperwaiz/videos' },
-  { name: 'Clever Consultant', handle: '@CleverConsultant', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@CleverConsultant/videos' },
-  { name: 'Study Abroad', handle: '@study__abroad', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@study__abroad' },
-  { name: 'Study Opportunities', handle: '@StudyOpportunities', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@StudyOpportunities/videos' },
   { name: 'Mr.T Scholarships Channel', handle: '@Mr.TScholarshipsChannel', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@Mr.TScholarshipsChannel/videos' },
   { name: 'Universities Page Visa Consultant', handle: '@universitiespagevisaconsultant', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@universitiespagevisaconsultant' },
   { name: 'Scholarships Root', handle: '@scholarships_root', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@scholarships_root/videos' },
-  { name: 'Naeem Iqbal', handle: '@NaeemIqbal', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@NaeemIqbal/videos' },
-  { name: 'TEN Universities & Scholarships', handle: '@tenunischo', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@tenunischo/videos' },
   { name: 'Scholarships Arena', handle: '@ScholarshipsArena-pk', text: 'University applications and scholarships around the world.', url: 'https://www.youtube.com/@ScholarshipsArena-pk/videos' }
 ];

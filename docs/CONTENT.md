@@ -106,7 +106,7 @@ The full Campus France Forum list (369 institutions, October 2026), shown at the
 
 ## Full programme catalogue — automatic
 
-The "All programmes" tab on `/programs` shows the complete Campus France catalogue of programmes taught in English (~1,300, every field).
+The "All programmes" tab on `/programs` shows the complete Campus France catalogue of programmes taught in English (~1,200, every field).
 
 - `scripts/fetch-catalogue.mjs` downloads it and saves `public/catalogue.json`. It runs automatically before every build (`prebuild`), so **every Netlify deploy refreshes it** — nothing to edit by hand.
 - To refresh without code changes: Netlify → Deploys → **Trigger deploy**.

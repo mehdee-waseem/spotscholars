@@ -8,7 +8,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Études en France / direct",
-  "link": "https://formations.uphf.fr/fr/formations/master-master/master-informatique-KZZQ4B8O/information-technology-for-smart-and-sustainable-mobility-it4ssm-KZZQ4OFW.html",
+  "link": "https://formations.uphf.fr/fr/formations/master-master/master-informatique-KZZQ4B8O/it-for-smart-and-sustainable-mobility-it4ssm-LS4R6Q1G.html",
   "note": "Apply: insa-hautsdefrance.fr/formation/candidature-inscription/candidature"
  },
  {
@@ -241,7 +241,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Direct application",
-  "link": "https://applications.sciencesmaths-paris.fr/fr/carte-des-masters-1035.htm",
+  "link": "https://sciencesmaths-paris.fr/en/our-programs/master",
   "note": "Run by FSMP across several Paris universities"
  },
  {
@@ -253,7 +253,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Direct application",
-  "link": "https://eeap.cnam.fr/telecommunications-and-networks-program"
+  "link": "https://eeap.cnam.fr/telecommunications-and-networks-program/"
  },
  {
   "id": "cnam-roc",
@@ -593,7 +593,7 @@
   "language": "English",
   "duration": "2 years (M1+M2)",
   "route": "Études en France",
-  "link": "https://www.univ-lille.fr/formations/fr-00002404",
+  "link": "https://formation.univ-lille.fr/fr/offre-de-formation/master-lmd-XB/master-economie-internationale-MG002403/international-economics-MX002404.html",
   "note": "France Excellence Pakistan – Climate Change scholarship"
  },
  {
@@ -628,7 +628,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Direct application",
-  "link": "https://psl.eu/formation/admissions/admissions-en-master/procedure-de-candidature-en-master"
+  "link": "https://www.psl.eu/en/admission/applications/admissions-to-masters-programmes/"
  },
  {
   "id": "dauphine-mathcs",
@@ -639,7 +639,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Direct application (MyCandidature)",
-  "link": "https://dauphine.psl.eu/en/training/masters-degrees/applications-and-admissions/masters-in-mathematics-and-computer-science",
+  "link": "https://dauphine.psl.eu/en/training/masters-degrees/applications-and-admissions-for-master",
   "note": "International students: dauphine.psl.eu → international students"
  },
  {
@@ -674,7 +674,7 @@
   "language": "French",
   "duration": "2 years",
   "route": "Direct application (eCandidat)",
-  "link": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/informatique-K2NDIF4R//",
+  "link": "https://odf.u-paris.fr/fr/offre-de-formation/master-XB/sciences-technologies-sante-STS/informatique-K2NDIF4R.html",
   "note": "Mostly French"
  },
  {
@@ -1104,7 +1104,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Direct application",
-  "link": "https://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/international-study-program"
+  "link": "https://www.u-bordeaux.fr/en/international/come-to-bordeaux/international-students/international-study-programmes/masters-english"
  },
  {
   "id": "uppa-industry40",
@@ -1328,18 +1328,18 @@
   "language": "English",
   "duration": "2 years",
   "route": "Études en France / direct",
-  "link": "https://formations.univ-amu.fr/en/master/5SSC"
+  "link": "https://formations.univ-amu.fr/fr/master/5SSC"
  },
  {
   "id": "psl-cogmaster",
-  "title": "Cogmaster — Master in Cognitive Science",
+  "title": "Master in Cognitive Science, ENS-PSL & EHESS (formerly Cogmaster)",
   "universityId": "psl",
   "level": "Master",
   "field": "Psychology & cognitive science",
   "language": "English",
   "duration": "2 years",
   "route": "Direct application",
-  "link": "https://psl.eu/en/education/cognitive-science-cogmaster"
+  "link": "https://master-cogsci.ens.psl.eu/en/"
  },
  {
   "id": "unistra-euroculture",
@@ -1350,7 +1350,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Direct application",
-  "link": "https://formations.unistra.fr/fr/formations/master-MAS/master-langues-et-societes-ME91/euroculture-PR575.html"
+  "link": "https://interculturel.unistra.fr/formations/master-langues-et-societes-parcours-euroculture/"
  },
  {
   "id": "umlp-rarebook",
@@ -1451,7 +1451,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Direct application",
-  "link": "https://www.master-neuroscience-paris.fr"
+  "link": "https://master-neuroscience-paris.fr/"
  },
  {
   "id": "unistra-bio",
@@ -1484,7 +1484,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Direct application",
-  "link": "https://psl.eu/formation/master-science-de-la-durabilite",
+  "link": "https://www.psl.eu/en/training/choose-your-training/masters-degree/sustainability-science/",
   "note": "National fees"
  },
  {
@@ -1496,7 +1496,7 @@
   "language": "English",
   "duration": "2 years + PhD track",
   "route": "Direct application",
-  "link": "https://formation.univ-pau.fr/en/programs/"
+  "link": "https://formation.univ-pau.fr/en/programs/science-technology-health-STS/master-degree-XB/master-water-sciences-L7EMA7JX.html"
  },
  {
   "id": "tsm-finance-it",
@@ -1641,7 +1641,7 @@
   "language": "English",
   "duration": "2.5 years",
   "route": "Direct application",
-  "link": "https://www.strate.education/programs/english-programs/graduate-program-transportation-design"
+  "link": "https://www.strate.design/formation/transportation-design-english"
  },
  {
   "id": "artfx-vfx",
@@ -1664,7 +1664,7 @@
   "language": "English",
   "duration": "2 years",
   "route": "Direct application",
-  "link": "https://psl.eu/en/education/enamoma"
+  "link": "https://www.psl.eu/en/training/choose-your-training/masters-degree/fashion-and-materials-enamoma-psl/"
  },
  {
   "id": "icl-summer",
@@ -1677,5 +1677,557 @@
   "route": "Direct application",
   "link": "https://www.univ-catholille.fr/en/lille-esp",
   "note": "Good first taste of France"
+ },
+ {
+  "id": "cf-4092",
+  "title": "Bachelor (L3) in Economics : Quantitative Economics",
+  "universityId": "st-etienne",
+  "level": "Bachelor",
+  "field": "Economics",
+  "language": "English",
+  "duration": "1 year (L3)",
+  "route": "Études en France / direct",
+  "link": "https://taughtie.campusfrance.org/tiesearch/#/program/4092",
+  "note": "Fees: EU and non EU students eligible to fee waiver: 178 € / year - Other non EU students : 2902 € / year"
+ },
+ {
+  "id": "cf-676",
+  "title": "International Master (M2) in Public Policies",
+  "universityId": "rennes",
+  "level": "Master",
+  "field": "Political science",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Études en France / direct",
+  "link": "https://eco.univ-rennes.fr/en/international-masters-degree-public-policies",
+  "note": "Fees: €250 per year for european students and students from partner universities, €3770 per year for non-european students"
+ },
+ {
+  "id": "cf-1999",
+  "title": "M2M HEC-Yale",
+  "universityId": "hec",
+  "level": "Master",
+  "field": "Business & management",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Direct application",
+  "link": "https://www.hec.edu/en/master-s-programs/dual-degree-programs/m2m-hec-yale",
+  "note": "Fees: €35,985 for the first year at HEC Paris; second-year tuition fees apply according to the rates of Yale School of Management"
+ },
+ {
+  "id": "cf-4056",
+  "title": "Master 1 in Applied Mathematics & Statistics",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Mathematics",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/applied-mathematics-and-statistics-program",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4042",
+  "title": "Master 1 in Biology, Biotechnology & Health",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Health & life sciences",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/biology-and-health-program",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4059",
+  "title": "Master 1 in BioMedical Engineering",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Health & life sciences",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/health-engineering-program/master-year-1-biomedical-engineering-bme",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4060",
+  "title": "Master 1 in Computer Science for Networks",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Networks & IoT",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/masters/computer-science-program/major-computer-science-networks-csn",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4061",
+  "title": "Master 1 in Cyber Physical Systems",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Computer science",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program/major-formal-methods-and-foundations-cyber-physical-systems-cps",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4062",
+  "title": "Master 1 in Cybersecurity",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Cybersecurity",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program/major-cybersecurity",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4063",
+  "title": "Master 1 in Data & Artificial Intelligence",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Data science & AI",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/masters/computer-science-program/major-data-and-artificial-intelligence-dataai",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4069",
+  "title": "Master in Digital Skills for Health Transformation",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Health & life sciences",
+  "language": "English",
+  "duration": "2 years (M1+M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/masters/health-engineering-program/master-year-1-digital-skills-health-transformation-ds4health",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-2555",
+  "title": "Master in Economics",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Economics",
+  "language": "English",
+  "duration": "2 years (M1+M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/economics-program/master-year-1-economics",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4064",
+  "title": "Master 1 in Foundations of Computer Science",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Computer science",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/masters/computer-science-program/major-foundations-computer-science-mpri",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4050",
+  "title": "Master 1 in High Energy Physics",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Physics & chemistry",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program/master-year-1-high-energy-physics",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4065",
+  "title": "Master 1 in Interaction, Graphics & Design",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Computer science",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/masters/computer-science-program/major-interaction-graphics-design",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4054",
+  "title": "Master 1 in Mathematics \"Jacques Hadamard\"",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Mathematics",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/masters/mathematics-and-applications-program/master-1-mathematiques-jacques-hadamard",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4046",
+  "title": "Master in Offshore Wind Energy",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Environment & climate",
+  "language": "English",
+  "duration": "2 years (M1+M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/energy-program/master-year-1-offwind-offshore-wind-energy",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4066",
+  "title": "Master in Quantum, Mathematics, Computer Science",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Computer science",
+  "language": "English",
+  "duration": "2 years (M1+M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program/major-quantum-mathematics-computer-science-qmi",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-2537",
+  "title": "Master 1 in Sciences and Technologies for Energy",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Environment & climate",
+  "language": "English",
+  "duration": "1 year (M1)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/masters/energy-program/master-year-1-energy",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4057",
+  "title": "Master 2 in Applied Mathematics & Statistics, Maj. Data Science",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Data science & AI",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/applied-mathematics-and-statistics-program/masters-data-science",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4058",
+  "title": "Master 2 in Applied Mathematics & Statistics, Maj. Statistics, Finance and Actuarial Science",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Mathematics",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/applied-mathematics-and-statistics-program/masters-statistics-finance-and-actuarial-science",
+  "note": "Fees: Between 4 870 € and 7 166 €"
+ },
+ {
+  "id": "cf-4086",
+  "title": "Master in Chemistry - International Physical and Analytical Chemistry",
+  "universityId": "upec",
+  "level": "Master",
+  "field": "Physics & chemistry",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Études en France / direct",
+  "link": "https://www.en.u-pec.fr/en/programs-in-english/master-in-chemistry-international-physical-and-analytical-chemistry-track",
+  "note": "Fees: EU students: national fees. Non-EU students: €3,950 per year at the master level"
+ },
+ {
+  "id": "cf-4043",
+  "title": "Master 2 in Chemistry and Interfaces",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Physics & chemistry",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/chemistry-program/master-year-2-chemistry-and-interfaces",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4051",
+  "title": "Master 2 in Computational Social Sciences",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Social sciences",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/sociology-program/master-2-quantitative-sociology-and-computational-social-science",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4031",
+  "title": "Master in Computer Science: Data, Agents, Knowledge in Artificial Intelligence",
+  "universityId": "st-etienne",
+  "level": "Master",
+  "field": "Data science & AI",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Études en France / direct",
+  "link": "https://ci.mines-stetienne.fr/dakai/",
+  "note": "Fees: EU and non EU students eligible to fee waiver: 255 € / year - Other non EU students : 3950 € / year"
+ },
+ {
+  "id": "cf-4090",
+  "title": "Master in Economics : Economics, Data and Decision Science",
+  "universityId": "st-etienne",
+  "level": "Master",
+  "field": "Economics",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Études en France / direct",
+  "link": "https://taughtie.campusfrance.org/tiesearch/#/program/4090",
+  "note": "Fees: EU and non EU students eligible to fee waiver: 255 € / year - Other non EU students : 3950 € / year"
+ },
+ {
+  "id": "cf-2531",
+  "title": "Master 2 in Electrical Engineering",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Electronics & telecoms",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/electrical-engineering-program/master-year-2-electrical-engineering-communications-information-processing",
+  "note": "Majors: Integration, Circuits and Systems; Multimedia Networking; Optical Networks and Photonic Systems; Radio Systems. Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4104",
+  "title": "Master in Innovation, Enterprise and Society – Societal Innovation",
+  "universityId": "upec",
+  "level": "Master",
+  "field": "Business & management",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Études en France / direct",
+  "link": "https://www.en.u-pec.fr/en/programs-in-english/masters-degree-in-innovation-enterprise-and-society-societal-innovation",
+  "note": "Fees: EU Student: national fees. Non-EU Student: €3,950 per year at the master level"
+ },
+ {
+  "id": "cf-4082",
+  "title": "Master 2 in International Urban Planning for Just Transitions",
+  "universityId": "upec",
+  "level": "Master",
+  "field": "Urban planning",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Études en France / direct",
+  "link": "https://www.en.u-pec.fr/en/programs-in-english/master-international-urban-planning-for-just-transitions-m2",
+  "note": "Fees: EU students: national fees. Non-EU students: €3,950 per year at the master level"
+ },
+ {
+  "id": "cf-4080",
+  "title": "Master in Language Science",
+  "universityId": "nantes",
+  "level": "Master",
+  "field": "Languages & literature",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Études en France / direct",
+  "link": "https://lettreslangages.univ-nantes.fr/fr/formations/graduate-programme-in-language-science-lscie-grad-master-level",
+  "note": "Fees: €255 , national fees - €3,950 per year for non EU Students"
+ },
+ {
+  "id": "cf-4049",
+  "title": "Master 2 in Large Facilities - Plasmas, Lasers, Accelerators, Tokamaks",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Physics & chemistry",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program/master-year-2-large-facilities",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4099",
+  "title": "Master 2 in Life Sciences : International Master of Bioacoustics",
+  "universityId": "st-etienne",
+  "level": "Master",
+  "field": "Health & life sciences",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Études en France / direct",
+  "link": "https://www.masterofbioacoustics.com/",
+  "note": "Fees: EU and non EU students eligible to fee waiver: 255 € / year - Other non EU students : 3950 € / year"
+ },
+ {
+  "id": "cf-1561",
+  "title": "Master 2 in Management & Public Affairs HEC Paris",
+  "universityId": "hec",
+  "level": "Master",
+  "field": "Political science",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.hec.edu/en/master-s-programs/dual-degree-programs/master-management-public-affairs-hec-fu-berlin",
+  "note": "Fees: €35,000"
+ },
+ {
+  "id": "cf-4048",
+  "title": "Master 2 in Materials Science for Sustainable Construction",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Engineering",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/civil-engineering-program/masters-materials-science-sustainable-construction",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4068",
+  "title": "Master 2 in Mechanical Engineering for Clinicians",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Health & life sciences",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/masters/health-engineering-program/master-year-2-mechanical-engineering-clinicians-mecencli",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4055",
+  "title": "Master 2 in Mechanics",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Engineering",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/mechanics-program/master-year-2-mechanics",
+  "note": "Majors: Fluids Mechanics; Water, Air Pollution and Energies. Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-2541",
+  "title": "Master 2 in Optimization, Games and Control",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Mathematics",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/mathematics-and-applications-program/master-year-2-optimization-games-and-control",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4053",
+  "title": "Master 2 in Physics by Research",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Physics & chemistry",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program/master-year-2-physics-research",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4052",
+  "title": "Master 2 in Physics of Plasmas and Fusion",
+  "universityId": "ip-paris",
+  "level": "Master",
+  "field": "Physics & chemistry",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Direct application",
+  "link": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program/master-2-physics-plasmas-and-fusion",
+  "note": "Fees: Between 255 € and 4 327 €"
+ },
+ {
+  "id": "cf-4079",
+  "title": "Master in Process Engineering for the Sustainable Valorisation of Bioresources",
+  "universityId": "nantes",
+  "level": "Master",
+  "field": "Environment & climate",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Études en France / direct",
+  "link": "https://polytech.univ-nantes.fr/en/academic-programs/international-masters/graduate-programme-green-factories-process-engineering-for-sustainable-valorisation-of-bioresources",
+  "note": "Fees: 12000€ per year"
+ },
+ {
+  "id": "cf-4101",
+  "title": "Master 2 in Sports and Exercise Sciences : Health & Performance Science",
+  "universityId": "st-etienne",
+  "level": "Master",
+  "field": "Sports management",
+  "language": "English",
+  "duration": "1 year (M2)",
+  "route": "Études en France / direct",
+  "link": "https://www.hps.gs-paths.fr/",
+  "note": "Fees: EU and non EU students eligible to fee waiver: 255 € / year - Other non EU students : 3950 € / year"
+ },
+ {
+  "id": "cf-519",
+  "title": "Master in Economics and Finance",
+  "universityId": "hec",
+  "level": "Master",
+  "field": "Economics",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Direct application",
+  "link": "https://www.hec.edu/en/master-s-programs/master-economics-finance",
+  "note": "Fees: 57,700 € for the full 2-year program"
+ },
+ {
+  "id": "cf-4076",
+  "title": "Master in Human Movement Sciences and Engineering for Sports Performance",
+  "universityId": "nantes",
+  "level": "Master",
+  "field": "Sports management",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Études en France / direct",
+  "link": "https://staps.univ-nantes.fr/en/master/human-movement-sciences-hu-move-niveau-master",
+  "note": "Fees: €255 , national fees - €3,950 per year for non EU students"
+ },
+ {
+  "id": "cf-693",
+  "title": "Master in Marketing",
+  "universityId": "hec",
+  "level": "Master",
+  "field": "Business & management",
+  "language": "English",
+  "duration": "16 months",
+  "route": "Direct application",
+  "link": "https://www.hec.edu/en/master-s-programs/master-marketing",
+  "note": "Fees: € 31,800"
+ },
+ {
+  "id": "cf-1994",
+  "title": "MSc in Accounting, Finance and Management",
+  "universityId": "hec",
+  "level": "Master",
+  "field": "Business & management",
+  "language": "English",
+  "duration": "18 months",
+  "route": "Direct application",
+  "link": "https://www.hec.edu/en/master-s-programs/master-accounting-finance-management",
+  "note": "Fees: 37,200 €"
+ },
+ {
+  "id": "cf-1996",
+  "title": "MSc in Data Science and AI for Business",
+  "universityId": "hec",
+  "level": "Master",
+  "field": "Data science & AI",
+  "language": "English",
+  "duration": "2 years",
+  "route": "Direct application",
+  "link": "https://www.hec.edu/en/master-s-programs/x-hec-programs/msc-data-science-business-x-hec",
+  "note": "Fees: 34,500 €"
  }
 ]
