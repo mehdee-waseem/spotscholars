@@ -9,6 +9,7 @@ import Home from '../src/pages/Home.jsx';
 import Scholarships from '../src/pages/Scholarships.jsx';
 import Programs from '../src/pages/Programs.jsx';
 import Universities from '../src/pages/Universities.jsx';
+import Erasmus from '../src/pages/Erasmus.jsx';
 import Guide from '../src/pages/Guide.jsx';
 import Resources from '../src/pages/Resources.jsx';
 import Contact from '../src/pages/Contact.jsx';
@@ -31,6 +32,8 @@ const pages = [
   ['/scholarships', '/scholarships', <Scholarships />],
   ['/programs', '/programs', <Programs />],
   ['/universities', '/universities', <Universities />],
+  ['/erasmus', '/erasmus', <Erasmus />],
+  ['/programs?view=mundus', '/programs', <Programs />],
   ['/resources', '/resources', <Resources />],
   ['/contact', '/contact', <Contact />],
   ['/no-such-page', '*', <NotFound />],

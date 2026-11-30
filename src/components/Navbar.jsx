@@ -9,7 +9,7 @@ export default function Navbar() {
   useEffect(() => setOpen(false), [pathname]);
 
   const linkClass = (n) => ({ isActive }) =>
-    `rounded-full px-3.5 py-2 text-sm font-medium transition ${
+    `rounded-full px-3.5 py-2 text-sm lg:px-2.5 xl:px-3.5 font-medium transition ${
       isActive || (n.match && pathname.startsWith(n.match)) ? 'bg-navy text-white' : 'text-navy-800 hover:bg-navy-50'
     }`;
 
