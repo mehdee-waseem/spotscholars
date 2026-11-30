@@ -57,7 +57,7 @@ describe('pages', () => {
   it.each(pages)('%s renders', (url, path, element) => {
     const html = render(url, path, element);
     expect(html).toContain('Scholarships'); // navbar link
-    expect(html).toContain('Erasmus+ platforms and organisations'); // footer
+    expect(html.includes('Erasmus+ platforms and organisations')).toBe(path === '/erasmus'); // footer
     expect(html.length).toBeGreaterThan(1000);
   });
 

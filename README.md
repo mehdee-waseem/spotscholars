@@ -184,7 +184,7 @@ spotscholars/
 │       ├── useFilters.js          # search text and filters kept in the URL
 │       ├── useListParams.js       # the same for paged lists
 │       ├── erasmus.js             # Erasmus+ filters, labels and links to other sources
-│       ├── erasmusOrgs.js         # Erasmus+ platforms and organisations in the footer
+│       ├── erasmusOrgs.js         # Erasmus+ platforms and organisations in the footer of /erasmus
 │       ├── countries.js           # country names and codes
 │       ├── catalogueMeta.js       # labels for catalogue fields, levels and regions
 │       └── links.js               # social links, menu, guide menu, deadline alerts
