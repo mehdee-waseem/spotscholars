@@ -1,13 +1,70 @@
 // Erasmus+ calls come from pages written by many people: reading them must be careful,
 // because a wrong date, fee or country would mislead a student.
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { collect, combine, dateRange, fee, forPeople, oneDate, pack, parseOpportunity, parsePost, parseSaltoDetails, parseSaltoList, parseYwh, saltoCountries, ywhData, ywhList } from '../netlify/functions/_erasmus.js';
+import { collect, combine, dateRange, fee, forPeople, markSeen, oneDate, pack, parseOpportunity, parsePost, parseSaltoDetails, parseSaltoList, parseYwh, saltoCountries, ywhData, ywhList } from '../netlify/functions/_erasmus.js';
 import { orgName, parseFilter, parseMundus, parseProject } from '../netlify/functions/_mundus.js';
 import handler from '../netlify/functions/erasmus.js';
-import { feeLabel, filterCalls, isOpen, unpack } from '../src/lib/erasmus.js';
+import rebuild from '../netlify/functions/rebuild.js';
+import refresh from '../netlify/functions/refresh.js';
+import { feeLabel, filterCalls, isNew, isOpen, unpack } from '../src/lib/erasmus.js';
 import { countryCode, countryName, flagCodes } from '../src/lib/countries.js';
 
-afterEach(() => vi.unstubAllGlobals());
+afterEach(() => { vi.unstubAllGlobals(); vi.unstubAllEnvs(); });
+
+describe('new calls', () => {
+  const previous = { updated: '2026-11-30T12:00:00Z', rows: [{ id: 's1' }, { id: 's2', seen: '2026-11-25' }] };
+  const mark = rows => markSeen({ rows }, previous).rows;
+
+  it('dates a call by the list it was missing from, once and for all', () => {
+    expect(mark([{ id: 's1' }, { id: 's2' }, { id: 's3' }])).toEqual([{ id: 's1' }, { id: 's2', seen: '2026-11-25' }, { id: 's3', seen: '2026-11-30' }]);
+  });
+
+  it('keeps the real published date', () => {
+    expect(mark([{ id: 'y9', posted: '2026-11-19' }])).toEqual([{ id: 'y9', posted: '2026-11-19' }]);
+  });
+
+  it('marks nothing when there is no previous list', () => {
+    for (const p of [null, { rows: [] }]) expect(markSeen({ rows: [{ id: 's1' }] }, p).rows).toEqual([{ id: 's1' }]);
+  });
+
+  it('sorts the newest first, then by deadline', () => {
+    const x = (id, over) => ({ id, text2: '', from: [], start: '2027-01-01', deadline: '2026-12-10', ...over });
+    const items = [x('old'), x('seen', { seen: '2026-11-28' }), x('soon', { deadline: '2026-12-01' }), x('posted', { posted: '2026-11-29' })];
+    expect(filterCalls(items, { sort: 'new' }).map(i => i.id)).toEqual(['posted', 'seen', 'soon', 'old']);
+  });
+
+  it('shows the New sign for 10 days', () => {
+    expect(isNew({ posted: '2026-11-20' }, '2026-11-30')).toBe(true);
+    expect(isNew({ posted: '2026-11-19' }, '2026-11-30')).toBe(false);
+    expect(isNew({ seen: '2026-11-30' }, '2026-11-30')).toBe(true);
+    expect(isNew({}, '2026-11-30')).toBe(false);
+  });
+});
+
+describe('scheduled functions', () => {
+  it('rebuild calls the hook, and does nothing without it', async () => {
+    const fetch = vi.fn(async () => new Response('', { status: 200 }));
+    vi.stubGlobal('fetch', fetch);
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    vi.stubEnv('NETLIFY_BUILD_HOOK', '');
+    await rebuild();
+    expect(fetch).not.toHaveBeenCalled();
+    vi.stubEnv('NETLIFY_BUILD_HOOK', 'https://hook.test/x');
+    await rebuild();
+    expect(fetch).toHaveBeenCalledWith('https://hook.test/x', { method: 'POST' });
+    vi.stubGlobal('fetch', async () => new Response('', { status: 500 }));
+    await expect(rebuild()).rejects.toThrow('500');
+  });
+
+  it('refresh opens both lists', async () => {
+    const fetch = vi.fn(async () => new Response('{}'));
+    vi.stubGlobal('fetch', fetch);
+    vi.spyOn(console, 'log').mockImplementation(() => {});
+    vi.stubEnv('URL', 'https://site.test');
+    await refresh();
+    expect(fetch.mock.calls.map(c => c[0])).toEqual(['https://site.test/api/erasmus?kind=short', 'https://site.test/api/erasmus?kind=volunteering']);
+  });
+});
 
 describe('dates', () => {
   it.each([

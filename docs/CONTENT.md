@@ -125,7 +125,8 @@ The "All programmes" tab on `/programs` shows the complete Campus France catalog
 | Youth Works Hub | youth exchanges and training courses | public pages only (its API is closed to robots); facts + link |
 | Telegram public channels | calls for one country | public previews; facts + link |
 
-- `/api/erasmus` reads them again every 6 hours. Closed calls disappear by themselves. The build also saves a copy, shown first and used if a source is down.
+- **New** = published, or first seen by us, in the last 10 days. SALTO gives no published date, so its cards say "New since" the date of our previous list.
+- `/api/erasmus` reads them again every 6 hours, even without visitors (`refresh` function). Closed calls disappear by themselves. The build also saves a copy, shown first and used if a source is down.
 - Left out on purpose (`forPeople` in `netlify/functions/_erasmus.js`): online events and everything for organisations (partner search, project writing, staff meetings, mentors).
 - Add a Telegram channel: one line in `CHANNELS` in `netlify/functions/_erasmus.js` (it must have a public preview at `t.me/s/<name>`), and in `MORE` in `src/lib/erasmus.js`.
 - Only linked, never copied: erasmus-projects.com, erasmusprojects.org, erasmuser.com, finderasmus.eu (they do not allow it), Instagram and WhatsApp.

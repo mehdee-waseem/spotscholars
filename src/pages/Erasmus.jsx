@@ -6,7 +6,7 @@ import Loader from '../components/Loader';
 import { SearchBox, Select, Pager } from '../components/ListControls';
 import { External, Pin, Clock, Info } from '../components/Icons';
 import { countryName } from '../lib/countries';
-import { COSTS, LENGTHS, MORE, feeLabel, filterCalls, showDate, showLength, unpack } from '../lib/erasmus';
+import { COSTS, LENGTHS, MORE, feeLabel, filterCalls, isNew, showDate, showLength, unpack } from '../lib/erasmus';
 import { useListParams } from '../lib/useListParams';
 import { unique } from '../lib/useFilters';
 
@@ -58,6 +58,7 @@ function Call({ x, today }) {
   return (
     <li className="card p-4 sm:p-5">
       <div className="flex flex-wrap gap-1.5">
+        {isNew(x, today) && <span className="chip !bg-navy !text-white">New</span>}
         <span className="chip-orange">{x.type}</span>
         <span className={`chip ${x.fee === 0 ? 'bg-green-50 text-green-700' : x.fee === '' ? 'bg-slate-100 text-slate-600' : 'bg-purple-50 text-purple-700'}`}>{feeLabel(x)}</span>
         <Deadline x={x} today={today} />
@@ -70,6 +71,8 @@ function Call({ x, today }) {
       </p>
       {x.text && <p className="mt-2 break-words text-sm">{x.text}</p>}
       <div className="mt-2 space-y-1 break-words">
+        {row('Published', x.posted && showDate(x.posted))}
+        {row('New since', x.seen && showDate(x.seen))}
         {row('You must live in', <Countries x={x} />)}
         {row('For', x.who)}
         {row('Send', x.needs)}
@@ -81,7 +84,7 @@ function Call({ x, today }) {
       <div className="mt-3 flex flex-wrap items-center gap-2">
         <a href={x.url} target="_blank" rel="noreferrer" className="btn-navy px-4 py-2">Details and apply <External width={15} height={15} /></a>
         {x.apply && <a href={x.apply} target="_blank" rel="noreferrer" className="btn-ghost px-4 py-2">Form or info pack <External width={15} height={15} /></a>}
-        <span className="text-xs text-slate-500">Source: {x.src}{x.org ? ` · ${x.org}` : ''}{x.posted ? ` · posted ${showDate(x.posted)}` : ''}</span>
+        <span className="text-xs text-slate-500">Source: {x.src}{x.org ? ` · ${x.org}` : ''}</span>
       </div>
     </li>
   );
@@ -133,7 +136,7 @@ export default function Erasmus() {
             <Select label="All types" value={f.type} onChange={v => set('type', v)} options={unique(items.map(x => x.type)).map(t => [t, t])} />
             <Select label="Any length" value={f.length} onChange={v => set('length', v)} options={LENGTHS.filter(l => items.some(x => l.test(x.days))).map(l => [l.id, l.label])} />
             {kind === 'short' && <Select label="Any cost" value={f.cost} onChange={v => set('cost', v)} options={COSTS.map(c => [c.id, c.label])} />}
-            <Select label="Sort: deadline first" value={f.sort} onChange={v => set('sort', v)} options={[['start', 'Sort: start date first']]} />
+            <Select label="Sort: deadline first" value={f.sort} onChange={v => set('sort', v)} options={[...(kind === 'short' ? [['new', 'Sort: newest first']] : []), ['start', 'Sort: start date first']]} />
           </div>
           <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
             <span><strong className="text-navy-900">{list.length}</strong> of {items.length} open calls</span>
