@@ -7,4 +7,4 @@ export default async () => {
   if (!res.ok) throw new Error(`Build hook answered ${res.status}`);
 };
 
-export const config = { schedule: '41 14 30 11 *' };
+export const config = { schedule: '0 4 * * 1' };
