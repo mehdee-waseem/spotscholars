@@ -846,6 +846,12 @@
   "intro": "Free courses and practice sites that help with Master's applications and internships.",
   "items": [
    {
+    "name": "Baltee Records — screen recorder",
+    "text": "Record presentations and project demos on Windows. Free and open source, built by SpotScholars.",
+    "url": "https://github.com/mehdee-waseem/baltee-records",
+    "highlight": true
+   },
+   {
     "name": "MIT — Introduction to Deep Learning",
     "text": "Full lecture series.",
     "url": "https://www.youtube.com/watch?v=6FkRvTtUc-o&list=PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8&index=1"
