@@ -131,3 +131,4 @@ The "All programmes" tab on `/programs` shows the complete Campus France catalog
 - Add a Telegram channel: one line in `CHANNELS` in `netlify/functions/_erasmus.js` (it must have a public preview at `t.me/s/<name>`), and in `MORE` in `src/lib/erasmus.js`.
 - Only linked, never copied: erasmus-projects.com, erasmusprojects.org, erasmuser.com, finderasmus.eu (they do not allow it), Instagram and WhatsApp.
 - No personal emails or phone numbers are shown.
+- The footer lists platforms and organisations (`src/lib/erasmusOrgs.js`). Open a website before you add it, and once a year check that all links still work.
