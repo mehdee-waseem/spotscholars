@@ -18,6 +18,10 @@ export const COSTS = [
 // Volunteering places stay open on the Youth Portal until the project ends.
 export const isOpen = (x, day) => x.deadline ? x.deadline >= day : (x.src === 'European Youth Portal' ? x.end : x.start) >= day;
 
+// Published, or first seen by us, in the last 10 days.
+const added = x => x.posted || x.seen || '';
+export const isNew = (x, day) => added(x) >= new Date(Date.parse(day) - 10 * 864e5).toISOString().slice(0, 10);
+
 export function unpack(data, day) {
   return (data?.rows || []).map(r => ({
     ...r,
@@ -39,7 +43,7 @@ export function filterCalls(items, f) {
     (!cost || cost.test(x.fee))
   ).sort((a, b) => f.sort === 'start'
     ? a.start.localeCompare(b.start)
-    : (a.deadline || '9999').localeCompare(b.deadline || '9999') || a.start.localeCompare(b.start));
+    : (f.sort === 'new' && added(b).localeCompare(added(a))) || (a.deadline || '9999').localeCompare(b.deadline || '9999') || a.start.localeCompare(b.start));
 }
 
 export const feeLabel = x => x.src === 'European Youth Portal' ? 'Free + pocket money'

@@ -428,6 +428,19 @@ export function pack(items) {
   return { lists, rows };
 }
 
+// SALTO gives no published date. A call that was not in the previous list is new since that list
+// was made. Calls of the very first list get no date, because we do not know it.
+export function markSeen(data, previous) {
+  if (!previous?.updated || !previous.rows?.length) return data;
+  const old = new Map(previous.rows.map(r => [r.id, r.seen || '']));
+  for (const r of data.rows) {
+    delete r.seen;
+    const seen = old.has(r.id) ? old.get(r.id) : previous.updated.slice(0, 10);
+    if (seen && !r.posted) r.seen = seen;
+  }
+  return data;
+}
+
 // `saved`: the file written at build time, with packed country lists.
 export async function collect(kind, saved, limit) {
   const known = saved?.rows?.map(r => ({ ...r, from: saved.lists[r.from] || [] }));
