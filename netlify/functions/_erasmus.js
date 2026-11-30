@@ -25,7 +25,7 @@ export const text = html => decode(String(html || '').replace(/<(style|script)[\
 export const short = (s, n) => s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, '') + '…';
 
 // The site never republishes personal contacts.
-const noContacts = s => s.replace(/https?:\/\/\S+|www\.\S+/g, '').replace(/\S+@\S+\.\w+/g, '').replace(/\+\d[\d\s().-]{7,}\d/g, '').replace(/\s+/g, ' ').trim();
+export const noContacts = s => s.replace(/https?:\/\/\S+|www\.\S+/g, '').replace(/\S+@\S+\.\w+/g, '').replace(/\+\d[\d\s().-]{7,}\d/g, '').replace(/\s+/g, ' ').trim();
 
 // ---------- dates ----------
 const MONTHS = [ // English, Spanish, Polish, Ukrainian, Armenian, Greek, Bulgarian

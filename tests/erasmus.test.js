@@ -2,7 +2,7 @@
 // because a wrong date, fee or country would mislead a student.
 import { describe, it, expect, vi, afterEach } from 'vitest';
 import { collect, combine, dateRange, fee, forPeople, oneDate, pack, parseOpportunity, parsePost, parseSaltoDetails, parseSaltoList, parseYwh, saltoCountries, ywhData, ywhList } from '../netlify/functions/_erasmus.js';
-import { parseFilter, parseMundus } from '../netlify/functions/_mundus.js';
+import { orgName, parseFilter, parseMundus, parseProject } from '../netlify/functions/_mundus.js';
 import handler from '../netlify/functions/erasmus.js';
 import { feeLabel, filterCalls, isOpen, unpack } from '../src/lib/erasmus.js';
 import { countryCode, countryName, flagCodes } from '../src/lib/countries.js';
@@ -262,7 +262,30 @@ describe('Erasmus Mundus catalogue', () => {
     const html = '<article class="ecl-card"><div class="ecl-content-block__title"><a\n  href="https://www.quanteem.eu/" class="x"><span class="ecl-link__label">Quantum &amp; Tech</span></a></div><div class="ecl-content-block__description"><p>QuanTEEM plus - Project overview<br /><a href="https://erasmus-plus.ec.europa.eu/projects/search/details/101325739">x</a></p></div></article>';
     expect(parseMundus(html)).toEqual([{ id: '101325739', title: 'Quantum & Tech', name: 'QuanTEEM plus', url: 'https://www.quanteem.eu/', project: '101325739' }]);
     expect(parseMundus('')).toEqual([]);
+    expect(parseMundus('<article class="ecl-card"><div class="ecl-content-block__title"><a href="https://www.mamaself.eu/" class="x"><span class="ecl-link__label">Materials</span></a></div></article>')).toMatchObject([{ id: 'Materials', url: 'https://www.mamaself.eu/', project: '' }]);
+    expect(parseMundus('<article><div class="ecl-content-block__title">RSS</div></article>')).toEqual([]);
     expect(parseFilter('<select name="c[]" x><option value="FR">France</option><option value="">All</option></select>', 'c')).toEqual([{ value: 'FR', label: 'France' }]);
     expect(parseFilter('', 'c')).toEqual([]);
+    expect(parseMundus('<article><div class="ecl-content-block__title"><a href="https://x.eu/"><span class="ecl-link__label">X</span></a></div><div class="ecl-content-block__description"><a href="https://ec.europa.eu/info/projects-details/43353764/101082454/ERASMUS2027">x</a></div></article>')[0].project).toBe('101082454');
+  });
+
+  it('reads the details of a programme', () => {
+    const json = { projectDocuments: [{ projectCallYear: '2026', projectEndDate: '2032-11-29T23:00:00.000+0000', projectDescription: 'A <b>joint</b> Master. Write to me@x.eu', organisations: [
+      { organisationName: 'KTH', organisationRole: 'partner', organisationCountry: 'EL' },
+      { organisationName: 'UNIVERSITE DE LORRAINE', organisationRole: 'coordinator', organisationCountry: 'FR' }
+    ] }] };
+    expect(parseProject(json)).toEqual({
+      about: 'A joint Master. Write to', unis: [{ name: 'Universite de Lorraine', country: 'FR', lead: true }, { name: 'KTH', country: 'GR', lead: false }],
+      countries: ['FR', 'GR'], call: 2026, until: '2032-11-30'
+    });
+    expect(parseProject(json, { project: { description: 'The full text.' } }).about).toBe('The full text.');
+    json.projectDocuments[0].projectDescription = 'The climate imp...';
+    expect(parseProject(json).about).toBe('The climate…');
+    expect(parseProject({ total: 0 })).toBeNull();
+  });
+
+  it('only changes names that are all in capitals', () => {
+    expect(orgName('Aalto University')).toBe('Aalto University');
+    expect(orgName('UNIVERSITA DEGLI STUDI DI MILANO')).toBe('Universita degli Studi di Milano');
   });
 });

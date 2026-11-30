@@ -111,7 +111,7 @@ The "All programmes" tab on `/programs` shows the complete Campus France catalog
 - `scripts/fetch-catalogue.mjs` downloads it and saves `public/catalogue.json`. It runs automatically before every build (`prebuild`), so **every Netlify deploy refreshes it** — nothing to edit by hand.
 - To refresh without code changes: Netlify → Deploys → **Trigger deploy**.
 - If Campus France is unreachable during a build, the old file is kept, and the page falls back to the live list via `/api/catalogue`.
-- The "Erasmus Mundus" tab shows the official EACEA catalogue, saved in `public/erasmus-mundus.json`. The list is refreshed at every build. Subjects, countries and lengths are refreshed with `npm run sync-mundus-tags` (about 20 minutes): run it once a year, in autumn, then commit the file.
+- The "Erasmus Mundus" tab shows the official EACEA catalogue, saved in `public/erasmus-mundus.json`. The list is refreshed at every build, and new programmes get their details (summary, universities, countries, EU funding dates) from the official Erasmus+ project database. Subjects and lengths, and a full refresh of the details, come with `npm run sync-mundus-tags` (about 10 minutes): run it once a year, in autumn, then commit the file.
 - The "SpotScholars picks" tab is your hand-curated `src/data/programs.json`, with notes and tips.
 
 ## Erasmus+ calls — automatic
