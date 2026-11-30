@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { NAV, GUIDE_NAV, LINKS } from '../lib/links';
+import { ERASMUS_ORGS } from '../lib/erasmusOrgs';
 import { WhatsApp, YouTube, Instagram, Mail, Facebook } from './Icons';
 
 export const socials = [
@@ -48,6 +49,22 @@ export default function Footer() {
           </ul>
         </div>
       </div>
+      <section className="border-t border-white/10" aria-labelledby="erasmus-orgs">
+        <div className="container-x py-10">
+          <h3 id="erasmus-orgs" className="font-display text-sm font-bold uppercase tracking-wider text-white">Erasmus+ platforms and organisations</h3>
+          <p className="mt-2 text-xs text-slate-400">Open their websites to search their own projects. We are not linked to them: always read their rules and fees, and see the <Link to="/erasmus" className="underline hover:text-orange">open calls</Link> on our site.</p>
+          <div className="mt-6 columns-2 gap-6 md:columns-3 lg:columns-5">
+            {ERASMUS_ORGS.map(g => (
+              <div key={g.title} className="mb-6">
+                <h4 className="break-after-avoid text-sm font-semibold text-orange">{g.title}</h4>
+                <ul className="mt-2 space-y-1.5 text-xs">
+                  {g.links.map(([label, url]) => <li key={url} className="break-inside-avoid"><a href={url} target="_blank" rel="noreferrer" className="hover:text-orange">{label}</a></li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       <div className="border-t border-white/10">
         <p className="container-x py-5 text-xs text-slate-500">
           © {new Date().getFullYear()} SpotScholars. Information is a guide only — always confirm deadlines and fees on official websites.

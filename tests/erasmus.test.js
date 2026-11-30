@@ -7,6 +7,7 @@ import handler from '../netlify/functions/erasmus.js';
 import rebuild from '../netlify/functions/rebuild.js';
 import refresh from '../netlify/functions/refresh.js';
 import { feeLabel, filterCalls, isNew, isOpen, unpack } from '../src/lib/erasmus.js';
+import { ERASMUS_ORGS } from '../src/lib/erasmusOrgs.js';
 import { countryCode, countryName, flagCodes } from '../src/lib/countries.js';
 
 afterEach(() => { vi.unstubAllGlobals(); vi.unstubAllEnvs(); });
@@ -38,6 +39,18 @@ describe('new calls', () => {
     expect(isNew({ posted: '2026-11-19' }, '2026-11-30')).toBe(false);
     expect(isNew({ seen: '2026-11-30' }, '2026-11-30')).toBe(true);
     expect(isNew({}, '2026-11-30')).toBe(false);
+  });
+});
+
+describe('footer links', () => {
+  const links = ERASMUS_ORGS.flatMap(g => g.links);
+  it('are https, named and listed once', () => {
+    for (const [label, url] of links) {
+      expect(label.length).toBeGreaterThan(1);
+      expect(new URL(url).protocol).toBe('https:');
+    }
+    expect(new Set(links.map(l => l[1])).size).toBe(links.length);
+    expect(new Set(links.map(l => l[0])).size).toBe(links.length);
   });
 });
 
