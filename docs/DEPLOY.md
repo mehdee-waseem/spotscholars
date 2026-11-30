@@ -24,6 +24,18 @@ Netlify sees the push → builds → site is live in ~1 minute
 
 Check progress under **Deploys** in Netlify. If a build fails, open it and read the log — it names the file and line.
 
+## Automatic refresh
+
+Two scheduled functions run by themselves (Netlify → **Logs → Functions** shows each run):
+
+- `refresh`: every 6 hours, reads the Erasmus+ sources again.
+- `rebuild`: every Monday at 4:00 UTC, rebuilds the site. It needs a build hook, once:
+  1. **Project configuration → Build & deploy → Build hooks → Add build hook**. Name `weekly`, branch `main`. Copy the link.
+  2. **Project configuration → Environment variables → Add a variable**: key `NETLIFY_BUILD_HOOK`, value = the link.
+  3. Deploy once more so the function can read it.
+
+The link is a secret: anyone who has it can start a build. Never put it in the code.
+
 ## Contact form emails
 
 The contact form uses Netlify Forms, which turns on automatically.

@@ -1,7 +1,7 @@
 // GET /api/erasmus?kind=short|volunteering — open Erasmus+ calls right now.
 // Netlify keeps the answer for 6 hours, then refreshes it in the background, so new calls
 // appear on the site without a deploy and the sources get only a few visits a day.
-import { collect } from './_erasmus.js';
+import { collect, markSeen } from './_erasmus.js';
 
 export default async req => {
   const url = new URL(req.url);
@@ -9,7 +9,7 @@ export default async req => {
   try {
     // Details (cost, requirements) saved at build time are reused; only new calls are downloaded.
     const saved = kind === 'short' ? await fetch(new URL('/erasmus-short.json', url)).then(r => r.json()).catch(() => null) : null;
-    const data = await collect(kind, saved, 15);
+    const data = markSeen(await collect(kind, saved, 15), saved);
     return new Response(JSON.stringify(data), {
       headers: {
         'Content-Type': 'application/json',
