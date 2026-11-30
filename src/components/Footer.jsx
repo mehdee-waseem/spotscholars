@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { NAV, GUIDE_NAV, LINKS } from '../lib/links';
 import { ERASMUS_ORGS } from '../lib/erasmusOrgs';
 import { WhatsApp, YouTube, Instagram, Mail, Facebook } from './Icons';
@@ -12,6 +12,7 @@ export const socials = [
 ];
 
 export default function Footer() {
+  const onErasmus = useLocation().pathname.startsWith('/erasmus');
   return (
     <footer className="mt-20 bg-navy-900 text-slate-300">
       <div className="container-x grid gap-10 py-14 md:grid-cols-4">
@@ -50,10 +51,10 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <section className="border-t border-white/10" aria-labelledby="erasmus-orgs">
+      {onErasmus && <section className="border-t border-white/10" aria-labelledby="erasmus-orgs">
         <div className="container-x py-10">
           <h3 id="erasmus-orgs" className="font-display text-sm font-bold uppercase tracking-wider text-white">Erasmus+ platforms and organisations</h3>
-          <p className="mt-2 text-xs text-slate-400">Open their websites to search their own projects. We are not linked to them: always read their rules and fees, and see the <Link to="/erasmus" className="underline hover:text-orange">open calls</Link> on our site.</p>
+          <p className="mt-2 text-xs text-slate-400">Open their websites to search their own projects. We are not linked to them: always read their rules and fees.</p>
           <div className="mt-6 columns-2 gap-6 md:columns-3 lg:columns-5">
             {ERASMUS_ORGS.map(g => (
               <div key={g.title} className="mb-6">
@@ -65,7 +66,7 @@ export default function Footer() {
             ))}
           </div>
         </div>
-      </section>
+      </section>}
       <div className="border-t border-white/10">
         <p className="container-x py-5 text-xs text-slate-500">
           © {new Date().getFullYear()} SpotScholars. Information is a guide only — always confirm deadlines and fees on official websites.

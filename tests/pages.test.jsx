@@ -57,7 +57,7 @@ describe('pages', () => {
   it.each(pages)('%s renders', (url, path, element) => {
     const html = render(url, path, element);
     expect(html).toContain('Scholarships'); // navbar link
-    expect(html).toContain('Erasmus+ platforms and organisations'); // footer
+    expect(html.includes('Erasmus+ platforms and organisations')).toBe(path === '/erasmus'); // footer
     expect(html.length).toBeGreaterThan(1000);
   });
 
@@ -71,6 +71,13 @@ describe('pages', () => {
     expect(html).toContain('src="/baltee-records.webp"');
     expect(existsSync('public/baltee-records.webp')).toBe(true);
     expect(html).toContain(`href="${LINKS.balteeRecordsDownload}"`);
+  });
+
+  it('shows KaamDhoondo on the home page, with its image and link', () => {
+    const html = render('/', '/', <Home />);
+    expect(html).toContain('src="/kaamdhoondo.webp"');
+    expect(existsSync('public/kaamdhoondo.webp')).toBe(true);
+    expect(html).toContain('Open KaamDhoondo');
   });
 
   it('keeps search filters from the URL', () => {
