@@ -11,7 +11,7 @@ const catalogue = JSON.parse(readFileSync(new URL('../public/catalogue.json', im
 
 describe('public/catalogue.json', () => {
   // The repository ships a small sample (complete: false). The build replaces it with
-  // the full catalogue (complete: true, ~1,300 rows); if that download fails, the
+  // the full catalogue (complete: true, ~1,200 rows); if that download fails, the
   // Programs page loads the live list from /api/catalogue instead.
   it('is either the sample or the full catalogue, and its count matches its rows', () => {
     expect(typeof catalogue.complete).toBe('boolean');

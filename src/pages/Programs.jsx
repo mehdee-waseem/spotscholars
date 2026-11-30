@@ -99,7 +99,7 @@ export default function Programs() {
   const [params, setParams] = useSearchParams();
   const view = params.get('view') === 'picks' ? 'picks' : 'all';
   const setView = v => setParams(v === 'picks' ? { view: 'picks' } : {}, { replace: true });
-  const total = data?.complete ? data.rows.length.toLocaleString() : '1,300+';
+  const total = data?.complete ? data.rows.length.toLocaleString() : '1,200+';
 
   return (
     <>
