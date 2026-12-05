@@ -231,7 +231,7 @@ Run `npm test` before you commit: the data tests catch broken links between prog
 
 ## 4. How it was built with AI
 
-**Agent:** Claude Code (Claude Opus 5.5). The first version was built in one session of Claude Code on the web; the course deliverables (CLAUDE.md, DevContainer, Docker, tests, CI, this README) were added with Claude Code desktop. Every commit carries `Co-Authored-By: Claude` and the first ones link to the original session.
+**Agent:** Claude Code (Claude Opus 5.5). The first version was built in one session of Claude Code on the web; the course deliverables (CLAUDE.md, DevContainer, Docker, tests, CI, this README) were added with Claude Code desktop. The first commits link to the original session.
 
 ### The cycle
 
