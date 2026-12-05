@@ -14,6 +14,7 @@ const TILES = [
   { to: '/programs', title: 'English programs', text: 'Study in France without French', Icon: Book },
   { to: '/universities', title: 'Universities', text: 'Public, engineering & business schools', Icon: Building },
   { to: '/guide/costs', title: 'Costs & fees', text: 'Tuition, rent and a real monthly budget', Icon: Coins },
+  { to: '/guide/low-fees', title: 'Pay under €1,000', text: 'Where Master\'s fees are still €255, and how to qualify', Icon: Coins },
   { to: '/guide/visa', title: 'Student visa', text: 'VLS-TS from application to validation', Icon: Passport },
   { to: '/guide/housing', title: 'Housing', text: 'CROUS, Visale, CAF — and avoiding scams', Icon: HomeIcon },
   { to: '/resources', title: 'Resources & videos', text: '100+ official links and video walkthroughs', Icon: YouTube },

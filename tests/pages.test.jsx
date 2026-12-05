@@ -73,6 +73,12 @@ describe('pages', () => {
     expect(html).toContain(`href="${LINKS.balteeRecordsDownload}"`);
   });
 
+  it('shows a home page tile for the under-€1,000 fee guide', () => {
+    const html = render('/', '/', <Home />);
+    // The footer lists every guide too, so check the tile's own text.
+    expect(html).toMatch(/href="\/guide\/low-fees"[^>]*>(?:(?!<\/a>).)*fees are still €255/s);
+  });
+
   it('shows KaamDhoondo on the home page, with its image and link', () => {
     const html = render('/', '/', <Home />);
     expect(html).toContain('src="/kaamdhoondo.webp"');
