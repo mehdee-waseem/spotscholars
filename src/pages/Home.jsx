@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useData } from '../lib/api';
-import { ScholarshipCard } from './Scholarships';
+import { ScholarshipCard, stillOpen } from './Scholarships';
 import CommunityCTA from '../components/CommunityCTA';
 import { VideoEmbed } from '../components/Video';
 import { FEATURED_VIDEO } from '../data/resources';
@@ -122,7 +122,8 @@ function ToolCard({ href, img, width, height, alt, title, text, points, note, ch
 
 export default function Home() {
   const { data } = useData('scholarships');
-  const featured = (data || []).filter(s => s.featured).slice(0, 3);
+  const today = new Date().toISOString().slice(0, 10);
+  const featured = (data || []).filter(s => s.featured && stillOpen(s, today)).slice(0, 3);
 
   return (
     <>

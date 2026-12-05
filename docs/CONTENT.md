@@ -27,6 +27,7 @@ JSON rules: every item is in `{ }`, items are separated by commas, text is in do
 - `type` must be one of: `Government`, `EU`, `University`, `Search tool` (these power the filter).
 - `levels` can include `Bachelor`, `Master`, `PhD`.
 - `featured: true` shows it on the home page (the first three featured ones are shown).
+- `deadlineDate` (optional, `YYYY-MM-DD`): the last day to apply. The scholarship hides itself from the day after. Leave it out when there is no fixed date. For several deadlines, give the last one.
 
 ## Add a programme — `src/data/programs.json`
 
