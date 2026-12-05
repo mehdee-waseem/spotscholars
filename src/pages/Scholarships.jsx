@@ -9,6 +9,9 @@ import { External, Clock, Info } from '../components/Icons';
 const TYPES = ['Government', 'EU', 'University', 'Search tool'];
 const LEVELS = ['Bachelor', 'Master', 'PhD'];
 
+// A scholarship with a `deadlineDate` disappears the day after that date.
+export const stillOpen = (s, today) => !s.deadlineDate || s.deadlineDate >= today;
+
 export function ScholarshipCard({ s }) {
   return (
     <article className="card flex flex-col p-6 transition hover:-translate-y-0.5 hover:shadow-lg">
@@ -54,7 +57,9 @@ export default function Scholarships() {
   const { data, loading } = useData('scholarships');
   const f = useFilters(['type', 'level']);
 
+  const today = new Date().toISOString().slice(0, 10);
   const list = (data || []).filter(s =>
+    stillOpen(s, today) &&
     matches(`${s.name} ${s.provider} ${s.description}`, f.query) &&
     (!f.values.type || s.type === f.values.type) &&
     (!f.values.level || s.levels.includes(f.values.level))

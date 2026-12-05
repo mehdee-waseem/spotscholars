@@ -7,7 +7,7 @@ import { MemoryRouter, Routes, Route } from 'react-router-dom';
 import Navbar from '../src/components/Navbar.jsx';
 import Footer from '../src/components/Footer.jsx';
 import Home from '../src/pages/Home.jsx';
-import Scholarships from '../src/pages/Scholarships.jsx';
+import Scholarships, { stillOpen } from '../src/pages/Scholarships.jsx';
 import Programs from '../src/pages/Programs.jsx';
 import Universities from '../src/pages/Universities.jsx';
 import Erasmus from '../src/pages/Erasmus.jsx';
@@ -78,6 +78,14 @@ describe('pages', () => {
     expect(html).toContain('src="/kaamdhoondo.webp"');
     expect(existsSync('public/kaamdhoondo.webp')).toBe(true);
     expect(html).toContain('Open KaamDhoondo');
+  });
+
+  it('hides a scholarship the day after its deadline', () => {
+    const s = { deadlineDate: '2026-12-15' };
+    expect(stillOpen(s, '2026-12-14')).toBe(true);
+    expect(stillOpen(s, '2026-12-15')).toBe(true); // last day
+    expect(stillOpen(s, '2026-12-16')).toBe(false);
+    expect(stillOpen({ deadline: 'Usually winter' }, '2030-01-01')).toBe(true); // no date: always shown
   });
 
   it('keeps search filters from the URL', () => {
