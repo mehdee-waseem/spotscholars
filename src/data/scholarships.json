@@ -608,5 +608,240 @@
   "tips": "Small, but easy to apply for.",
   "link": "https://www.mastersportal.com/scholarships/8992/idil-scholarship.html",
   "featured": false
+ },
+ {
+  "id": "me3-4s-erasmus-mundus",
+  "name": "Erasmus Mundus ME3-4S scholarship (energy & environment)",
+  "provider": "IMT Atlantique and the ME3-4S consortium (European Union)",
+  "type": "EU",
+  "levels": [
+   "Master"
+  ],
+  "funding": "Fully funded",
+  "amount": "Programme fees and health insurance, plus €1,400 per month for 24 months. About 17 scholarships per intake",
+  "deadline": "24 January 2027, 11:59 pm (September 2027 intake)",
+  "deadlineDate": "2027-01-24",
+  "countries": "Students from all countries, including Pakistan",
+  "description": "Two-year Erasmus Mundus Master in Management and Engineering of Environment and Energy, taught in English, led by IMT Atlantique (Nantes). You need a 3-year Bachelor's in science or engineering. One online application covers admission and the scholarship.",
+  "tips": "English can be shown with a test or an official letter saying your degree was taught in English.",
+  "link": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s/apply-me3-4s",
+  "featured": false,
+  "links": [
+   {
+    "label": "IMT Atlantique — ME3-4S programme",
+    "url": "https://www.imt-atlantique.fr/en/study/masters/emjmd/me3-4s"
+   },
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1246"
+   }
+  ]
+ },
+ {
+  "id": "idhl-generations-solidaires",
+  "name": "Fondation Générations Solidaires scholarship — human rights Master (IDHL Lyon)",
+  "provider": "Lyon Institute of Human Rights (IDHL, Catholic University of Lyon)",
+  "type": "University",
+  "levels": [
+   "Master"
+  ],
+  "funding": "Partial",
+  "amount": "About €9,500 per year: tuition and part of living costs. Travel to Lyon is not covered",
+  "deadline": "15 February 2027 (CampusBourses)",
+  "deadlineDate": "2027-02-15",
+  "countries": "Listed for Pakistan and many other countries — law and political science students under 26",
+  "description": "For the first year of the IDHL Master's in international human rights law, renewable for the second year. Courses are mostly in French, so you need a good level of French (DELF or similar).",
+  "tips": "Add IDHL to your Études en France basket: without it, the school cannot process your application. You must return home after the Master.",
+  "link": "https://www.ucly.fr/l-ucly/nos-ecoles/institut-des-droits-de-lhomme-de-lyon-idhl/",
+  "featured": false,
+  "links": [
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1435"
+   }
+  ]
+ },
+ {
+  "id": "imt-atlantique-msc-excellence",
+  "name": "IMT Atlantique MSc Excellence scholarships",
+  "provider": "IMT Atlantique (Nantes, Brest, Rennes)",
+  "type": "University",
+  "levels": [
+   "Master"
+  ],
+  "funding": "Tuition only",
+  "amount": "Tuition discount: up to 45% (MSc IT) or 5–50% (MSc MOST, Nuclear Engineering, PM3E). No cash",
+  "deadline": "MSc in Information Technology: 25 March 2027. MSc MOST, Nuclear Engineering and PM3E: 30 April 2027",
+  "deadlineDate": "2027-03-25",
+  "countries": "All nationalities",
+  "description": "Every applicant to these English-taught MSc programmes is considered automatically. You need a science or engineering background and an English test (TOEFL, IELTS, TOEIC or Cambridge).",
+  "tips": "No separate form: a strong admission file (grades, motivation, references) is the scholarship application.",
+  "link": "https://www.imt-atlantique.fr/apply",
+  "featured": false,
+  "links": [
+   {
+    "label": "MSc in Information Technology",
+    "url": "https://www.imt-atlantique.fr/it"
+   },
+   {
+    "label": "MSc Supply Chains and Transport (MOST)",
+    "url": "https://www.imt-atlantique.fr/mplp"
+   },
+   {
+    "label": "MSc in Nuclear Engineering",
+    "url": "https://www.imt-atlantique.fr/ne"
+   },
+   {
+    "label": "MSc Environmental & Energy Engineering (PM3E)",
+    "url": "https://www.imt-atlantique.fr/pbpe"
+   },
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1243"
+   },
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1040"
+   },
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1039"
+   },
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1038"
+   }
+  ]
+ },
+ {
+  "id": "uca-spectrum",
+  "name": "Spectrum Graduate School Master scholarships (Université Côte d'Azur)",
+  "provider": "Université Côte d'Azur — Spectrum Graduate School (science and engineering)",
+  "type": "University",
+  "levels": [
+   "Master"
+  ],
+  "funding": "Partial",
+  "amount": "€1,000 per month for 10 months",
+  "deadline": "4 April 2027 (results 18 May 2027)",
+  "deadlineDate": "2027-04-04",
+  "countries": "No age or nationality limit",
+  "description": "Excellence scholarships for Master's students in science and engineering programmes of the Spectrum Graduate School in Nice. You apply by email to the school.",
+  "tips": "Read the call on the school page first: it lists the documents (passport copy and others) to send.",
+  "link": "https://spectrum.univ-cotedazur.fr/bourses-dexcellence-de-master",
+  "featured": false,
+  "links": [
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1685"
+   }
+  ]
+ },
+ {
+  "id": "irmia-mobiliti",
+  "name": "IRMIA++ Mobil'ITI Master grant (Strasbourg)",
+  "provider": "University of Strasbourg — ITI IRMIA++",
+  "type": "University",
+  "levels": [
+   "Master"
+  ],
+  "funding": "Partial",
+  "amount": "€7,000 to €9,500 for one academic year, including travel costs",
+  "deadline": "30 April 2027 (interviews in summer 2027)",
+  "deadlineDate": "2027-04-30",
+  "countries": "All nationalities",
+  "description": "For Master's students in mathematics, physics and computer science who join the IRMIA++ graduate programme, taught in English. Apply first for the Master's, then for the graduate programme and the grant on one form.",
+  "tips": "You must follow the whole graduate programme, or you may have to pay the grant back.",
+  "link": "https://irmiapp.unistra.fr/training/admission",
+  "featured": false,
+  "links": [
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1379"
+   }
+  ]
+ },
+ {
+  "id": "essca-excellence",
+  "name": "ESSCA Excellence Scholarship",
+  "provider": "ESSCA School of Management",
+  "type": "University",
+  "levels": [
+   "Bachelor",
+   "Master"
+  ],
+  "funding": "Tuition only",
+  "amount": "15% to 30% off first-year tuition",
+  "deadline": "15 May 2027 (CampusBourses)",
+  "deadlineDate": "2027-05-15",
+  "countries": "International applicants",
+  "description": "Every application sent through ESSCA's international admissions is reviewed for this scholarship automatically. It rewards grades and real achievements (leadership, volunteering, sport, business projects).",
+  "tips": "You need at least B2 in the language your programme is taught in.",
+  "link": "https://www.essca.eu/en/programmes/all-programmes/",
+  "featured": false,
+  "links": [
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1761"
+   }
+  ]
+ },
+ {
+  "id": "rennes-sb",
+  "name": "Rennes School of Business scholarships",
+  "provider": "Rennes School of Business",
+  "type": "University",
+  "levels": [
+   "Bachelor",
+   "Master"
+  ],
+  "funding": "Tuition only",
+  "amount": "Excellence Scholarship: up to €5,000 off tuition. \"Bienvenue en France\" Scholarship: €500 off tuition",
+  "deadline": "30 June 2027",
+  "deadlineDate": "2027-06-30",
+  "countries": "All nationalities",
+  "description": "Two tuition discounts for admitted students. Once accepted, open the Scholarships tab on the admission platform to apply.",
+  "tips": "The Scholarships tab only appears after you are admitted, so apply for admission early.",
+  "link": "https://www.rennes-sb.com/fees-and-scholarships/",
+  "featured": false,
+  "links": [
+   {
+    "label": "Rennes School of Business — admission platform",
+    "url": "https://application.rennes-sb.com/"
+   },
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1268"
+   },
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1269"
+   }
+  ]
+ },
+ {
+  "id": "gem-international",
+  "name": "GEM international programme scholarships",
+  "provider": "Grenoble Ecole de Management (GEM)",
+  "type": "University",
+  "levels": [
+   "Bachelor",
+   "Master"
+  ],
+  "funding": "Tuition only",
+  "amount": "A tuition discount decided by a committee (BBA, MSc, MBA)",
+  "deadline": "31 July 2027 (CampusBourses)",
+  "deadlineDate": "2027-07-31",
+  "countries": "All nationalities",
+  "description": "You ask for a GEM scholarship in your admission application. A committee chooses the winners and the amount.",
+  "tips": "GEM also nominates students for the Eiffel scholarship. Apply early to be considered for both.",
+  "link": "https://www.grenoble-em.com/en/scholarships-funding-your-program/",
+  "featured": false,
+  "links": [
+   {
+    "label": "Campus France — CampusBourses entry",
+    "url": "https://campusbourses.campusfrance.org/#/program/1080"
+   }
+  ]
  }
 ]
