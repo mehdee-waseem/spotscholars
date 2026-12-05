@@ -25,6 +25,7 @@ export const GUIDE_NAV = [
   { slug: 'pakistan', label: 'Applying from Pakistan' },
   { slug: 'admissions', label: 'How to apply' },
   { slug: 'costs', label: 'Costs & tuition' },
+  { slug: 'low-fees', label: 'Pay under €1,000' },
   { slug: 'visa', label: 'Student visa' },
   { slug: 'housing', label: 'Housing' },
   { slug: 'arrival', label: 'First weeks' }

@@ -98,6 +98,25 @@ describe('guides and navigation', () => {
     for (const { slug } of GUIDE_NAV) expect(GUIDES[slug], slug).toBeDefined();
   });
 
+  it('links every guide to official https pages', () => {
+    for (const [slug, g] of Object.entries(GUIDES)) {
+      for (const l of g.links) {
+        expect(l.label, slug).toBeTruthy();
+        expect(l.url, slug).toMatch(/^https:\/\//);
+      }
+    }
+  });
+
+  it('gives every university in the low-fees guide its own official link', () => {
+    const g = GUIDES['low-fees'];
+    const names = g.sections.flatMap(s => s.blocks).filter(b => b.table).flatMap(b => b.table.rows.map(r => r[0]));
+    expect(names.length).toBeGreaterThan(10);
+    for (const n of names) {
+      const name = n.replace(/ \(.*\)$/, '');
+      expect(g.links.some(l => l.label.startsWith(name)), n).toBe(true);
+    }
+  });
+
   it('gives every menu entry a path and a label', () => {
     for (const item of NAV) {
       expect(item.to).toMatch(/^\//);

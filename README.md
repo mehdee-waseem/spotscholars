@@ -70,7 +70,7 @@ That's all you need: with no database, the site uses the JSON files in `src/data
 
 | Task | Command |
 | --- | --- |
-| Run the tests (171 tests) | `npm test` |
+| Run the tests (174 tests) | `npm test` |
 | Tests in watch mode | `npm run test:watch` |
 | Production build | `npm run build` (downloads the Campus France catalogue first) |
 | Build without the download | `npx vite build` |
@@ -129,7 +129,7 @@ flowchart LR
 3. `npm run build` first runs `prebuild` → `scripts/fetch-catalogue.mjs`, which downloads the Campus France "Taught in English" catalogue (about 1,200 programmes plus each one's website, fees and length) into `public/catalogue.json`. If Campus France is down, it keeps the old file and the build carries on. Two more scripts save the open Erasmus+ calls (`fetch-erasmus.mjs`) and the Erasmus Mundus list (`fetch-mundus.mjs`) in the same way.
 4. Vite builds the React app into `dist/`; Netlify bundles each function with esbuild.
 5. `netlify.toml` routing: `/api/*` → the functions, every other path → `index.html` (so React Router handles `/programs`, `/guide/visa`…), and files in `/assets/` are cached for a year.
-6. In parallel, GitHub Actions (`.github/workflows/ci.yml`) runs the 171 tests, a production build, and builds and starts the Docker image.
+6. In parallel, GitHub Actions (`.github/workflows/ci.yml`) runs the 174 tests, a production build, and builds and starts the Docker image.
 7. To refresh the catalogue without changing code: Netlify → Deploys → **Trigger deploy**. First-time setup, the contact-form emails and a custom domain are in [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ### API
@@ -204,7 +204,7 @@ spotscholars/
 │   ├── fetch-mundus.mjs           # before every build → Erasmus Mundus list
 │   └── seed-supabase.mjs          # copies the JSON data into Supabase (optional)
 ├── public/                        # logos, favicons, og-image, web manifest, catalogue.json, erasmus-mundus.json
-├── tests/                         # Vitest, 171 tests: api, data, catalogue, catalogue sync, Erasmus+, pages
+├── tests/                         # Vitest, 174 tests: api, data, catalogue, catalogue sync, Erasmus+, pages
 ├── supabase/schema.sql            # optional database tables
 ├── docs/                          # CONTENT.md, DEPLOY.md, SUPABASE.md
 ├── .devcontainer/devcontainer.json  # development environment
