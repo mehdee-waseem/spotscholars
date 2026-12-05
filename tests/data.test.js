@@ -31,6 +31,15 @@ describe('scholarships.json', () => {
     expect(scholarships.filter(s => s.featured).length).toBeGreaterThanOrEqual(3);
   });
 
+  it('gives every extra link a label and a working address', () => {
+    for (const s of scholarships.filter(s => s.links)) {
+      for (const l of s.links) {
+        expect(l.label, s.id).toBeTruthy();
+        expect(isUrl(l.url), `${s.id}: ${l.url}`).toBe(true);
+      }
+    }
+  });
+
   it('uses real calendar dates in deadlineDate', () => {
     for (const s of scholarships.filter(s => s.deadlineDate)) {
       expect(s.deadlineDate, s.id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
