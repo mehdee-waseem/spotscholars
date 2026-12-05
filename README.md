@@ -37,7 +37,7 @@
 | --- | --- | --- |
 | Home | `/` | Search, the "two roads" admissions explainer, journey steps, featured scholarships, deadline countdown banner, FAQ, our other tools (KaamDhoondo, Baltee Records) |
 | Scholarships | `/scholarships` | 35 scholarships, searchable, filter by type and level |
-| Programs | `/programs` | Full Campus France catalogue (~1,200 programmes, refreshed at every deploy) + 195 hand-picked programmes with tips + the Erasmus Mundus catalogue (189 Master's, with countries, universities, summary and EU funding dates) |
+| Programs | `/programs` | Full Campus France catalogue (~1,200 programmes, refreshed at every deploy) + 214 hand-picked programmes with tips + the Erasmus Mundus catalogue (189 Master's, with countries, universities, summary and EU funding dates) |
 | Universities | `/universities` | 83 curated institutions + searchable list of all 369 Campus France Forum institutions |
 | Erasmus+ | `/erasmus` | Open youth exchanges, training courses and volunteering places from several sources, refreshed every 6 hours, with a "New" sign and the published date; filters by country, eligibility, length and cost |
 | Guides | `/guide/pakistan`, `/guide/admissions`, `/guide/costs`, `/guide/visa`, `/guide/housing`, `/guide/arrival` | Six step-by-step guides |
@@ -70,7 +70,7 @@ That's all you need: with no database, the site uses the JSON files in `src/data
 
 | Task | Command |
 | --- | --- |
-| Run the tests (171 tests) | `npm test` |
+| Run the tests (174 tests) | `npm test` |
 | Tests in watch mode | `npm run test:watch` |
 | Production build | `npm run build` (downloads the Campus France catalogue first) |
 | Build without the download | `npx vite build` |
@@ -129,7 +129,7 @@ flowchart LR
 3. `npm run build` first runs `prebuild` → `scripts/fetch-catalogue.mjs`, which downloads the Campus France "Taught in English" catalogue (about 1,200 programmes plus each one's website, fees and length) into `public/catalogue.json`. If Campus France is down, it keeps the old file and the build carries on. Two more scripts save the open Erasmus+ calls (`fetch-erasmus.mjs`) and the Erasmus Mundus list (`fetch-mundus.mjs`) in the same way.
 4. Vite builds the React app into `dist/`; Netlify bundles each function with esbuild.
 5. `netlify.toml` routing: `/api/*` → the functions, every other path → `index.html` (so React Router handles `/programs`, `/guide/visa`…), and files in `/assets/` are cached for a year.
-6. In parallel, GitHub Actions (`.github/workflows/ci.yml`) runs the 171 tests, a production build, and builds and starts the Docker image.
+6. In parallel, GitHub Actions (`.github/workflows/ci.yml`) runs the 174 tests, a production build, and builds and starts the Docker image.
 7. To refresh the catalogue without changing code: Netlify → Deploys → **Trigger deploy**. First-time setup, the contact-form emails and a custom domain are in [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ### API
@@ -172,7 +172,7 @@ spotscholars/
 │   │   └── CommunityCTA.jsx · Video.jsx · Icons.jsx · Loader.jsx · EmptyState.jsx
 │   ├── data/                      # ← THE CONTENT: edit these to update the site
 │   │   ├── scholarships.json      # 35 scholarships
-│   │   ├── programs.json          # 195 hand-picked programmes with tips
+│   │   ├── programs.json          # 214 hand-picked programmes with tips
 │   │   ├── universities.json      # 83 institutions
 │   │   ├── forum-members.json     # 369 Campus France Forum institutions
 │   │   ├── private-institutions.json  # private/consular schools in the catalogue
@@ -204,7 +204,7 @@ spotscholars/
 │   ├── fetch-mundus.mjs           # before every build → Erasmus Mundus list
 │   └── seed-supabase.mjs          # copies the JSON data into Supabase (optional)
 ├── public/                        # logos, favicons, og-image, web manifest, catalogue.json, erasmus-mundus.json
-├── tests/                         # Vitest, 171 tests: api, data, catalogue, catalogue sync, Erasmus+, pages
+├── tests/                         # Vitest, 174 tests: api, data, catalogue, catalogue sync, Erasmus+, pages
 ├── supabase/schema.sql            # optional database tables
 ├── docs/                          # CONTENT.md, DEPLOY.md, SUPABASE.md
 ├── .devcontainer/devcontainer.json  # development environment
@@ -285,7 +285,7 @@ From that, the agent read the course slides, compared the repository with the re
 
 | | |
 | --- | --- |
-| Works | All 8 sections; search and filters; 35 scholarships, 195 hand-picked + ~1,200 catalogue programmes, 83 + 369 institutions, 6 guides, 100+ links; contact form; deadline banner; `/api/health` OK |
+| Works | All 8 sections; search and filters; 35 scholarships, 214 hand-picked + ~1,200 catalogue programmes, 83 + 369 institutions, 6 guides, 100+ links; contact form; deadline banner; `/api/health` OK |
 | Tests | 171 passing (`npm test`), run in CI on every push |
 | Not yet | Supabase isn't switched on (data comes from JSON); there are no analytics, so I don't know how many students use it yet; the guides are English-only |
 

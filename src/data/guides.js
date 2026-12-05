@@ -268,6 +268,104 @@ export const GUIDES = {
     ]
   },
 
+  'low-fees': {
+    title: 'Pay under €1,000 a year',
+    eyebrow: 'Money',
+    intro:
+      'Since the decree of 19 May 2026, non-EU students at French public universities pay €3,950 a year for a Master\'s unless they are exempt. A few universities still let new students pay the normal €255. Here is where, and how to qualify anywhere.',
+    sections: [
+      {
+        heading: 'The short answer',
+        blocks: [
+          { p: 'The normal fee is €255 a year for a Master\'s and €178 for a Bachelor\'s. Non-EU students pay €3,950 and €2,902 unless they are exempt. Universities can now exempt at most 30% of their non-EU students in 2026–27, 25% in 2027–28 and 20% after that, so no public university can promise €255 to everyone any more.' }
+        ]
+      },
+      {
+        heading: 'Where new non-EU Master\'s students paid €255 in 2026–27',
+        blocks: [
+          { table: {
+            head: ['University', '2026–27 for new non-EU Master\'s students', '2027–28', 'English-taught Master\'s in our catalogue'],
+            rows: [
+              ['Université de Lille', '€255 automatically, no application needed', 'Not announced yet', '9, plus 19 new graduate-programme Master\'s'],
+              ['Sorbonne Université', 'Exempt if you apply and meet the criteria (every eligible applicant got it)', 'Not announced: the policy covers 2026–27 only', '22'],
+              ['Université Paris Cité', '€255: partial exemption for every eligible student', 'Higher fees apply unless you get an exemption', '27'],
+              ['Université Grenoble Alpes', '€255 if you apply and declare your income; granted broadly', 'Exemptions only on social and financial grounds', '34'],
+              ['Université Clermont Auvergne', '€255 only for students told before enrolling that they were exempt', 'Not announced yet', '1']
+            ]
+          } },
+          { note: 'Most universities have not published their 2027–28 rules yet; their boards usually vote in spring or early summer. Check the official page again before you accept an offer. Last checked: 5 December 2026.' }
+        ]
+      },
+      {
+        heading: 'Universities that charge €3,950 but take exemption requests',
+        blocks: [
+          { table: {
+            head: ['University', 'Who can get the €255 rate in 2026–27'],
+            rows: [
+              ['Université de Bordeaux', 'Automatic for some cooperation-agreement degrees; others on request, after review'],
+              ['Université Paris-Saclay', 'Individual exemption based on your situation and income; 2027–28 details to come'],
+              ['Nantes Université', 'Students under a reciprocal agreement and students already enrolled at Nantes'],
+              ['Université de Strasbourg', 'Mainly students already enrolled at Strasbourg (transition measures)'],
+              ['Université de Tours', 'Partial exemption on request, based on your situation (30% cap)'],
+              ['Université de Poitiers', 'Partial exemption on request, based on your situation (30% cap)'],
+              ['Université de Pau (UPPA)', 'Automatic for French Government scholarship and agreement students; others can ask the exemption committee'],
+              ['Université de Bretagne Occidentale (Brest)', 'Exemption based on personal circumstances, up to 30% of students'],
+              ['Université de Rouen Normandie', 'Individual exemptions up to 30%, priority to social and financial hardship'],
+              ['Université Claude Bernard Lyon 1', 'Partial exemption on request'],
+              ['Université de Montpellier', 'Limited individual exemptions, which can be granted after enrolment'],
+              ['Université Côte d\'Azur', 'Partial exemption after review by the exemption committee'],
+              ['Université Paris 8', 'Exemption on request based on your situation; the university urges every student to apply']
+            ]
+          } }
+        ]
+      },
+      {
+        heading: 'Ways to pay less at any public university',
+        blocks: [
+          { list: [
+            'PhD: €398 a year for every nationality. Doctoral students never pay the higher fee.',
+            'French Government scholarship (BGF) or another French state scholarship: you are automatically exempt from the higher fee.',
+            'Exchange or cooperation agreement between your home university and the French one (with reciprocity): you pay the normal fee or nothing.',
+            'Exemption based on your personal situation and income: you apply to the university, within the 30% / 25% / 20% cap.',
+            'Already exempt in 2025–26: you keep the exemption until you finish that degree at the same university.'
+          ] }
+        ]
+      },
+      {
+        heading: 'How to ask for an exemption',
+        blocks: [
+          { steps: [
+            'Open the university\'s exemption page (links below) as soon as you are admitted. Each university has its own dates: Lille took 2026–27 Master\'s requests until 31 October 2026.',
+            'Prepare proof of your situation: your family\'s income documents, bank statements and any scholarship letter.',
+            'Submit the request on the university\'s platform, usually at or after enrolment.',
+            'Some universities decide after enrolment (Bordeaux, Montpellier), so keep proof of what you paid and ask how refunds work.'
+          ] }
+        ]
+      }
+    ],
+    links: [
+      { label: 'Service Public — the May 2026 decree explained', url: 'https://www.service-public.gouv.fr/particuliers/actualites/A18927' },
+      { label: 'Université de Lille — fee exemptions', url: 'https://www.univ-lille.fr/formation/exoneration' },
+      { label: 'Sorbonne Université — enrolment and tuition fees', url: 'https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees' },
+      { label: 'Université Paris Cité — fees and exemptions', url: 'https://u-paris.fr/droits-dinscription-tarifs-exonerations/' },
+      { label: 'Université Grenoble Alpes — what the decree changes', url: 'https://www.univ-grenoble-alpes.fr/news/headlines/international-students-what-the-new-decree-changes-regarding-tuition-fees-at-uga-1775896.kjsp' },
+      { label: 'Université Clermont Auvergne — board decision, 2 June 2026 (PDF)', url: 'https://www.uca.fr/medias/fichier/delib-ca-20260602-02-droits-differencies_1780568889147-pdf' },
+      { label: 'Université de Bordeaux — non-EU students', url: 'https://www.u-bordeaux.fr/formation/candidatures-et-inscriptions/cout-des-etudes/etudiants-extra-communautaires' },
+      { label: 'Université Paris-Saclay — tuition fees', url: 'https://www.universite-paris-saclay.fr/admission/droits-dinscription' },
+      { label: 'Nantes Université — fees FAQ 2026–27', url: 'https://english.univ-nantes.fr/international/come-to-nantes/faq-on-differentiated-fees-2026-2027-academic-year' },
+      { label: 'Université de Strasbourg — fee chart 2026–27 (PDF)', url: 'https://de.unistra.fr/sites/default/files/2026-04/Refonte_Schemas_Droits_Differencies_26-27.pdf' },
+      { label: 'Université de Tours — fee reform', url: 'https://international.univ-tours.fr/english-version/admission-process-for-international-students/7-reform-of-differentiated-tuition-fees-for-non-eu-international-students' },
+      { label: 'Université de Poitiers — tuition fees 2026–27', url: 'https://www.univ-poitiers.fr/en/find-a-course/how-to-submit-an-application-without-reference-to-an-exchange-program/partial-waiver-of-fees-for-foreign-students-from-countries-outside-the-european-union/' },
+      { label: 'Université de Pau — non-EU students', url: 'https://formation.univ-pau.fr/en/admissions/non-eu-students.html' },
+      { label: 'Université de Bretagne Occidentale — fees and exemptions', url: 'https://univ-brest.fr/en/actualite/differentiated-tuiton-fees' },
+      { label: 'Université de Rouen Normandie — fees from 2026–27', url: 'https://www.univ-rouen.fr/actualites/application-des-droits-dinscription-differencies-a-luniversite-de-rouen-normandie-a-compter-de-la-rentree-universitaire-2026-2027/' },
+      { label: 'Université Claude Bernard Lyon 1 — fees and exemptions', url: 'https://www.univ-lyon1.fr/formation/inscription-et-scolarite/international-students-differential-tuition-fees-and-exemptions-for-academic-year-2026-2027' },
+      { label: 'Université de Montpellier — international students 2026–27', url: 'https://www.umontpellier.fr/en/international/etudier-a-letranger/etudiants-internationaux-annee-universitaire-2026-2027/' },
+      { label: 'Université Côte d\'Azur — tuition fees', url: 'https://univ-cotedazur.fr/formation/candidater-et-s-inscrire/droits-dinscription' },
+      { label: 'Université Paris 8 — fees for non-EU students', url: 'https://www.univ-paris8.fr/Application-des-droits-differencies-pour-les-etudiants-extra-communautaires' }
+    ]
+  },
+
   visa: {
     title: 'Student visa (VLS-TS)',
     eyebrow: 'Visa',
