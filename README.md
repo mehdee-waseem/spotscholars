@@ -40,7 +40,7 @@
 | Programs | `/programs` | Full Campus France catalogue (~1,200 programmes, refreshed at every deploy) + 214 hand-picked programmes with tips + the Erasmus Mundus catalogue (189 Master's, with countries, universities, summary and EU funding dates) |
 | Universities | `/universities` | 83 curated institutions + searchable list of all 369 Campus France Forum institutions |
 | Erasmus+ | `/erasmus` | Open youth exchanges, training courses and volunteering places from several sources, refreshed every 6 hours, with a "New" sign and the published date; filters by country, eligibility, length and cost |
-| Guides | `/guide/pakistan`, `/guide/admissions`, `/guide/costs`, `/guide/visa`, `/guide/housing`, `/guide/arrival` | Six step-by-step guides |
+| Guides | `/guide/pakistan`, `/guide/admissions`, `/guide/costs`, `/guide/low-fees`, `/guide/visa`, `/guide/housing`, `/guide/arrival` | Seven step-by-step guides, including "Pay under €1,000 a year": where new non-EU Master's students still pay €255 and how to ask for an exemption |
 | Resources | `/resources` | 100+ official links in 11 groups, YouTube session and video guides |
 | Contact | `/contact` | Contact form (Netlify Forms) and community links |
 
@@ -176,7 +176,7 @@ spotscholars/
 │   │   ├── universities.json      # 83 institutions
 │   │   ├── forum-members.json     # 369 Campus France Forum institutions
 │   │   ├── private-institutions.json  # private/consular schools in the catalogue
-│   │   ├── guides.js              # the six guides
+│   │   ├── guides.js              # the seven guides
 │   │   ├── resources.js           # link groups, featured video, video guides, channels
 │   │   └── resources-extra.json   # extra link groups
 │   └── lib/
@@ -285,8 +285,8 @@ From that, the agent read the course slides, compared the repository with the re
 
 | | |
 | --- | --- |
-| Works | All 8 sections; search and filters; 35 scholarships, 214 hand-picked + ~1,200 catalogue programmes, 83 + 369 institutions, 6 guides, 100+ links; contact form; deadline banner; `/api/health` OK |
-| Tests | 171 passing (`npm test`), run in CI on every push |
+| Works | All 8 sections; search and filters; 35 scholarships, 214 hand-picked + ~1,200 catalogue programmes, 83 + 369 institutions, 7 guides, 100+ links; contact form; deadline banner; `/api/health` OK |
+| Tests | 175 passing (`npm test`), run in CI on every push |
 | Not yet | Supabase isn't switched on (data comes from JSON); there are no analytics, so I don't know how many students use it yet; the guides are English-only |
 
 **Next steps, in order:**
