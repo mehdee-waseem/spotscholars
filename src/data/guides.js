@@ -155,7 +155,7 @@ export const GUIDES = {
         blocks: [
           { p: 'Grandes écoles, engineering and business schools, Erasmus Mundus programmes and many English-taught Master\'s run their own online application. After admission you still go through Campus France using the Pre-Consular ("already accepted") route before the visa.' },
           { list: [
-            'Find the programme page and its application portal (see our Programs page).',
+            'Find the programme page and its application portal (see our Programs page, or "Apply directly" in the menu for public universities that take direct applications from Pakistan).',
             'Check the deadline — the earliest round usually has the most scholarships.',
             'After the offer letter, complete the Pre-Consular procedure for your country.',
             'Then apply for the visa.'

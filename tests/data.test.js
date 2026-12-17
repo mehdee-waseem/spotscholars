@@ -7,6 +7,7 @@ import programs from '../src/data/programs.json';
 import universities from '../src/data/universities.json';
 import forumMembers from '../src/data/forum-members.json';
 import privateInstitutions from '../src/data/private-institutions.json';
+import directApply from '../src/data/direct-apply.json';
 import { GUIDES } from '../src/data/guides.js';
 import { GUIDE_NAV, NAV, ALERTS, LINKS } from '../src/lib/links.js';
 
@@ -137,5 +138,28 @@ describe('guides and navigation', () => {
       if (name === 'email') expect(url).toMatch(/@/);
       else expect(isUrl(url), name).toBe(true);
     }
+  });
+});
+
+describe('direct-apply.json', () => {
+  const list = directApply.programmes;
+  const iso = /^\d{4}-\d{2}-\d{2}$/;
+  const isPrivate = name => privateInstitutions.private.some(p => p.toLowerCase() === name.toLowerCase());
+
+  it('has a check date and unique ids', () => {
+    expect(directApply.checked).toMatch(iso);
+    expect(duplicates(list.map(x => x.id))).toEqual([]);
+  });
+
+  it.each(list.map(x => [x.id, x]))('%s is complete, public and under €5,000', (_, x) => {
+    for (const key of ['title', 'institution', 'city', 'level', 'field', 'language', 'feeNote']) expect(x[key], key).toBeTruthy();
+    expect(x.link).toMatch(/^https:\/\//);
+    if (x.apply) expect(x.apply).toMatch(/^https:\/\//);
+    expect(Number.isInteger(x.fee)).toBe(true);
+    expect(x.fee).toBeGreaterThanOrEqual(0);
+    expect(x.fee).toBeLessThan(5000);
+    expect(isPrivate(x.institution)).toBe(false);
+    if (x.opens) expect(x.opens).toMatch(/^\d{4}-\d{2}(-\d{2})?$/);
+    for (const d of x.deadlines) expect(d).toMatch(iso);
   });
 });
