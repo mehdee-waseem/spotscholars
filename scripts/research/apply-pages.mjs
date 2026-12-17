@@ -4,7 +4,8 @@
 // "how to apply" links on the same site. A person then checks every result on the
 // official page before anything goes into src/data/.
 //
-//   node scripts/research/apply-pages.mjs <in.json> <out.json>
+//   node --use-system-ca scripts/research/apply-pages.mjs <in.json> <out.json>
+// (--use-system-ca: some university sites need the Windows/macOS certificate store.)
 //
 // Polite by design: one request at a time per site, a pause between requests,
 // robots.txt respected, a clear User-Agent.
@@ -12,7 +13,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 const UA = 'SpotScholars research (student guide; https://spotscholars.netlify.app)';
 const PAUSE_MS = 1500;
-const SITES_AT_ONCE = 20;
+const SITES_AT_ONCE = 8;
 const KEYWORDS = /deadline|date limite|apply|application|candidat|admission|études en france|etudes en france|campus france|\beef\b|ecandidat|mon ?master|tuition|fees?\b|frais|droits d'inscription|€|euros?\b|open(s|ing)? (on|from)|session|round/i;
 const APPLY_LINK = /apply|application|admission|candidat|how to|inscription/i;
 
@@ -87,7 +88,7 @@ async function get(url) {
 async function main() {
   const [input, output] = process.argv.slice(2);
   const results = await readFile(output, 'utf8').then(JSON.parse).catch(() => ({}));
-  const items = JSON.parse(await readFile(input, 'utf8')).filter(it => !results[it.key]); // resume
+  const items = JSON.parse(await readFile(input, 'utf8')).filter(it => !results[it.key] || results[it.key].error); // resume, and retry failures
   const save = () => writeFile(output, JSON.stringify(results, null, 1));
   const bySite = {};
   for (const it of items) (bySite[new URL(it.url).host] ??= []).push(it);
