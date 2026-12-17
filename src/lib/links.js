@@ -14,6 +14,7 @@ export const LINKS = {
 export const NAV = [
   { to: '/scholarships', label: 'Scholarships' },
   { to: '/programs', label: 'Programs' },
+  { to: '/apply-direct', label: 'Apply direct', wideOnly: true }, // top bar only from 1280px; always in the mobile menu
   { to: '/universities', label: 'Universities' },
   { to: '/erasmus', label: 'Erasmus+' },
   { to: '/guide/pakistan', label: 'Guides', match: '/guide' },
@@ -33,6 +34,12 @@ export const GUIDE_NAV = [
 
 // Time-sensitive alerts on the home page. They hide automatically after `until`.
 export const ALERTS = [
+  {
+    until: '2027-05-31',
+    text: 'Missed Études en France? See the Master\'s programmes at public universities that take direct applications from Pakistan, for under €5,000 a year.',
+    to: '/apply-direct',
+    cta: 'See the list'
+  },
   {
     until: '2026-12-15',
     text: 'Deadline extended: Études en France (Pakistan) and the France Excellence Pakistan – Climate Change scholarship now close on 15 December 2026.',
