@@ -96,6 +96,25 @@
    "note": "Students from Études en France countries apply only on the Nantes graduate programme platform, not on Études en France."
   },
   {
+   "id": "cf4133",
+   "title": "Master's degree (M1) in Applied Mathematics",
+   "institution": "Grenoble INP - UGA",
+   "city": "Grenoble",
+   "level": "Master",
+   "field": "Sciences, environment & maths",
+   "language": "English",
+   "fee": 255,
+   "feeNote": "€255 in 2026–27 for every nationality. From 2027–28 the university applies a new national fee decree; the non-EU fee for 2027–28 is not published yet.",
+   "opens": "2027-01-01",
+   "deadlines": [
+    "2027-03-30"
+   ],
+   "rounds": "Platform opens 1 Jan 2027. If you need Études en France for your visa, submit by 30 Mar 2027. Admission committees: 14 Jan, 4 Feb, 11 Mar 2027 and later.",
+   "link": "https://applied-math-master.imag.fr",
+   "apply": "https://relint.imag.fr/MainEn/Admission",
+   "note": "Joint Master's of Université Grenoble Alpes and Grenoble INP (Ensimag). Apply on the school's own platform (FSA). After you are accepted, use Études en France for the visa."
+  },
+  {
    "id": "cf4042",
    "title": "Master's Degree (M1) in Biology, Biotechnology & Health",
    "institution": "Institut Polytechnique de Paris",
@@ -193,6 +212,25 @@
    "link": "https://www.ip-paris.fr/en/education/masters/chemistry-program/master-year-1-chemistry-and-interfaces",
    "apply": "https://www.ip-paris.fr/en/admissions",
    "note": "Apply on the IP Paris portal only. Applications sent through Campus France are not reviewed."
+  },
+  {
+   "id": "cf67",
+   "title": "Master's degree (M1) in Computer Science",
+   "institution": "Grenoble INP - UGA",
+   "city": "Grenoble",
+   "level": "Master",
+   "field": "Engineering & computer science",
+   "language": "English",
+   "fee": 255,
+   "feeNote": "€255 in 2026–27 for every nationality. From 2027–28 the university applies a new national fee decree; the non-EU fee for 2027–28 is not published yet.",
+   "opens": "2027-01-01",
+   "deadlines": [
+    "2027-03-30"
+   ],
+   "rounds": "Platform opens 1 Jan 2027. If you need Études en France for your visa, submit by 30 Mar 2027. Admission committees: 14 Jan, 4 Feb, 11 Mar 2027 and later.",
+   "link": "https://m1-mosig.gricad-pages.univ-grenoble-alpes.fr/",
+   "apply": "https://relint.imag.fr/MainEn/Admission",
+   "note": "Joint Master's of Université Grenoble Alpes and Grenoble INP (Ensimag). Apply on the school's own platform (FSA). After you are accepted, use Études en France for the visa."
   },
   {
    "id": "cf2529",
@@ -1367,6 +1405,25 @@
    "note": "Apply on Paris-Saclay's INCEPTION platform; dates are set per programme there. After admission, create your Études en France account."
   },
   {
+   "id": "cf4132",
+   "title": "Master's degree in Artificial intelligence",
+   "institution": "Grenoble INP - UGA",
+   "city": "Grenoble",
+   "level": "Master",
+   "field": "Engineering & computer science",
+   "language": "English",
+   "fee": 255,
+   "feeNote": "€255 in 2026–27 for every nationality. From 2027–28 the university applies a new national fee decree; the non-EU fee for 2027–28 is not published yet.",
+   "opens": "2027-01-01",
+   "deadlines": [
+    "2027-03-30"
+   ],
+   "rounds": "Platform opens 1 Jan 2027. If you need Études en France for your visa, submit by 30 Mar 2027. Admission committees: 14 Jan, 4 Feb, 11 Mar 2027 and later.",
+   "link": "https://m-ai.imag.fr/",
+   "apply": "https://relint.imag.fr/MainEn/Admission",
+   "note": "Joint Master's of Université Grenoble Alpes and Grenoble INP (Ensimag). Apply on the school's own platform (FSA). After you are accepted, use Études en France for the visa."
+  },
+  {
    "id": "cf4031",
    "title": "Master's degree in Computer Science - Data, Agents, Knowledge in Artificial Intelligence",
    "institution": "Université Jean Monnet Saint-Étienne",
@@ -1384,6 +1441,25 @@
    "link": "https://ci.mines-stetienne.fr/dakai/",
    "apply": "https://international-sciencemasters.univ-st-etienne.fr/login",
    "note": "Students from Études en France countries also apply on the International Masters platform. Non-EU deadline: 31 March."
+  },
+  {
+   "id": "cf1628",
+   "title": "Master's degree in Cybersecurity",
+   "institution": "Grenoble INP - UGA",
+   "city": "Grenoble",
+   "level": "Master",
+   "field": "Engineering & computer science",
+   "language": "English",
+   "fee": 255,
+   "feeNote": "€255 in 2026–27 for every nationality. From 2027–28 the university applies a new national fee decree; the non-EU fee for 2027–28 is not published yet.",
+   "opens": "2027-01-01",
+   "deadlines": [
+    "2027-03-30"
+   ],
+   "rounds": "Platform opens 1 Jan 2027. If you need Études en France for your visa, submit by 30 Mar 2027. Admission committees: 14 Jan, 4 Feb, 11 Mar 2027 and later.",
+   "link": "https://cybersecurity.imag.fr/",
+   "apply": "https://relint.imag.fr/MainEn/Admission",
+   "note": "Joint Master's of Université Grenoble Alpes and Grenoble INP (Ensimag). Apply on the school's own platform (FSA). After you are accepted, use Études en France for the visa."
   },
   {
    "id": "cf3136",
@@ -1404,6 +1480,25 @@
    "link": "https://www.ec-lyon.fr/en/academics/master-degrees/international-master/master-water-wind-engineering",
    "apply": "https://www.ec-lyon.fr/en/academics/undergraduate-doctorate/master/applications-masters-programmes",
    "note": "Apply on candidature.ec-lyon.fr. Centrale Lyon recommends also filing on Études en France at the same time; if you missed it, ask Campus France Pakistan about the \"already accepted\" route."
+  },
+  {
+   "id": "cf1629",
+   "title": "Master's degree in Operations Research, Combinatorics and Optimization",
+   "institution": "Grenoble INP - UGA",
+   "city": "Grenoble",
+   "level": "Master",
+   "field": "Engineering & computer science",
+   "language": "English",
+   "fee": 255,
+   "feeNote": "€255 in 2026–27 for every nationality. From 2027–28 the university applies a new national fee decree; the non-EU fee for 2027–28 is not published yet.",
+   "opens": "2027-01-01",
+   "deadlines": [
+    "2027-03-30"
+   ],
+   "rounds": "Platform opens 1 Jan 2027. If you need Études en France for your visa, submit by 30 Mar 2027. Admission committees: 14 Jan, 4 Feb, 11 Mar 2027 and later.",
+   "link": "https://orco.imag.fr/",
+   "apply": "https://relint.imag.fr/MainEn/Admission",
+   "note": "Joint Master's of Université Grenoble Alpes and Grenoble INP (Ensimag). Apply on the school's own platform (FSA). After you are accepted, use Études en France for the visa."
   },
   {
    "id": "cf3248",
@@ -1442,6 +1537,25 @@
    "link": "https://manutech-sleight.com/graduate-studies/msc-in-optics-image-vision-multimedia-oivm-/pe-photonics-engineering/",
    "apply": "https://international-sciencemasters.univ-st-etienne.fr/login",
    "note": "Students from Études en France countries also apply on the International Masters platform. Non-EU deadline: 31 March."
+  },
+  {
+   "id": "cf1114",
+   "title": "Master's degree in Science - Industrial and Applied Mathematics",
+   "institution": "Grenoble INP - UGA",
+   "city": "Grenoble",
+   "level": "Master",
+   "field": "Engineering & computer science",
+   "language": "English",
+   "fee": 255,
+   "feeNote": "€255 in 2026–27 for every nationality. From 2027–28 the university applies a new national fee decree; the non-EU fee for 2027–28 is not published yet.",
+   "opens": "2027-01-01",
+   "deadlines": [
+    "2027-03-30"
+   ],
+   "rounds": "Platform opens 1 Jan 2027. If you need Études en France for your visa, submit by 30 Mar 2027. Admission committees: 14 Jan, 4 Feb, 11 Mar 2027 and later.",
+   "link": "https://msiam.imag.fr/",
+   "apply": "https://relint.imag.fr/MainEn/Admission",
+   "note": "Joint Master's of Université Grenoble Alpes and Grenoble INP (Ensimag). Apply on the school's own platform (FSA). After you are accepted, use Études en France for the visa."
   },
   {
    "id": "ps-m1-biologie-agrosciences-sciences-du-vegetal-plant",
