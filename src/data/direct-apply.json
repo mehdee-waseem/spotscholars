@@ -3,6 +3,25 @@
  "checked": "2026-12-17",
  "programmes": [
   {
+   "id": "cf3199",
+   "title": "Erasmus Mundus Joint Master in Cybersecurity",
+   "institution": "Université Bretagne Sud",
+   "city": "Lorient",
+   "level": "Master",
+   "field": "Engineering & computer science",
+   "language": "English",
+   "fee": 4500,
+   "feeNote": "€4,500 a year if you do not get an Erasmus Mundus scholarship.",
+   "opens": "",
+   "deadlines": [
+    "2027-03-31"
+   ],
+   "rounds": "",
+   "link": "https://cyberus.univ-ubs.fr/en/index.html",
+   "apply": "https://master-cyberus.eu/admission/schedule-and-selection-process",
+   "note": "Erasmus Mundus programme: apply on its own platform. Offers must be accepted by 31 May 2027."
+  },
+  {
    "id": "cf2691",
    "title": "Master of Science in Computer Networks and IoT Systems",
    "institution": "Conservatoire National des Arts et Métiers (CNAM)",
@@ -1329,6 +1348,26 @@
    "link": "https://ci.mines-stetienne.fr/dakai/",
    "apply": "https://international-sciencemasters.univ-st-etienne.fr/login",
    "note": "Students from Études en France countries also apply on the International Masters platform. Non-EU deadline: 31 March."
+  },
+  {
+   "id": "cf3136",
+   "title": "Master's degree in Environmental Risk, Water and Wind Engineering track",
+   "institution": "École Centrale de Lyon",
+   "city": "Ecully",
+   "level": "Master",
+   "field": "Sciences, environment & maths",
+   "language": "English",
+   "fee": 3941,
+   "feeNote": "Non-EU rate (EU: €254).",
+   "opens": "2026-12-08",
+   "deadlines": [
+    "2027-02-14",
+    "2027-04-01"
+   ],
+   "rounds": "8 Dec 2026 – 14 Feb 2027, then 11 Dec 2026 – 1 Apr 2027",
+   "link": "https://www.ec-lyon.fr/en/academics/master-degrees/international-master/master-water-wind-engineering",
+   "apply": "https://www.ec-lyon.fr/en/academics/undergraduate-doctorate/master/applications-masters-programmes",
+   "note": "Apply on candidature.ec-lyon.fr. Centrale Lyon recommends also filing on Études en France at the same time; if you missed it, ask Campus France Pakistan about the \"already accepted\" route."
   },
   {
    "id": "cf3248",
