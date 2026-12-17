@@ -9,7 +9,7 @@ export default function Navbar() {
   useEffect(() => setOpen(false), [pathname]);
 
   const linkClass = (n) => ({ isActive }) =>
-    `rounded-full px-3.5 py-2 text-sm lg:px-2.5 xl:px-3.5 font-medium transition ${
+    `whitespace-nowrap rounded-full px-3.5 py-2 text-sm lg:px-2.5 xl:px-3.5 font-medium transition ${
       isActive || (n.match && pathname.startsWith(n.match)) ? 'bg-navy text-white' : 'text-navy-800 hover:bg-navy-50'
     }`;
 
@@ -25,7 +25,7 @@ export default function Navbar() {
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
           {NAV.map(n => (
-            <NavLink key={n.to} to={n.to} className={linkClass(n)}>{n.label}</NavLink>
+            <NavLink key={n.to} to={n.to} className={p => `${linkClass(n)(p)}${n.wideOnly ? ' hidden xl:block' : ''}`}>{n.label}</NavLink>
           ))}
         </nav>
 

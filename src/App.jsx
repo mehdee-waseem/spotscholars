@@ -7,6 +7,7 @@ import Loader from './components/Loader';
 const Home = lazy(() => import('./pages/Home'));
 const Scholarships = lazy(() => import('./pages/Scholarships'));
 const Programs = lazy(() => import('./pages/Programs'));
+const ApplyDirect = lazy(() => import('./pages/ApplyDirect'));
 const Erasmus = lazy(() => import('./pages/Erasmus'));
 const Universities = lazy(() => import('./pages/Universities'));
 const Guide = lazy(() => import('./pages/Guide'));
@@ -46,6 +47,7 @@ export default function App() {
               <Route path="/" element={<Home />} />
               <Route path="/scholarships" element={<Scholarships />} />
               <Route path="/programs" element={<Programs />} />
+              <Route path="/apply-direct" element={<ApplyDirect />} />
               <Route path="/universities" element={<Universities />} />
               <Route path="/erasmus" element={<Erasmus />} />
               <Route path="/guide/:slug" element={<Guide />} />

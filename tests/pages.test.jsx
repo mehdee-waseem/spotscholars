@@ -9,6 +9,7 @@ import Footer from '../src/components/Footer.jsx';
 import Home from '../src/pages/Home.jsx';
 import Scholarships, { stillOpen } from '../src/pages/Scholarships.jsx';
 import Programs from '../src/pages/Programs.jsx';
+import ApplyDirect from '../src/pages/ApplyDirect.jsx';
 import Universities from '../src/pages/Universities.jsx';
 import Erasmus from '../src/pages/Erasmus.jsx';
 import Guide from '../src/pages/Guide.jsx';
@@ -32,6 +33,8 @@ const pages = [
   ['/', '/', <Home />],
   ['/scholarships', '/scholarships', <Scholarships />],
   ['/programs', '/programs', <Programs />],
+  ['/apply-direct', '/apply-direct', <ApplyDirect />],
+  ['/apply-direct?when=open', '/apply-direct', <ApplyDirect />],
   ['/universities', '/universities', <Universities />],
   ['/erasmus', '/erasmus', <Erasmus />],
   ['/programs?view=mundus', '/programs', <Programs />],
@@ -71,6 +74,11 @@ describe('pages', () => {
     expect(html).toContain('src="/baltee-records.webp"');
     expect(existsSync('public/baltee-records.webp')).toBe(true);
     expect(html).toContain(`href="${LINKS.balteeRecordsDownload}"`);
+  });
+
+  it('lists IP Paris on the apply-directly page and links it from the home page', () => {
+    expect(render('/apply-direct', '/apply-direct', <ApplyDirect />)).toContain('Institut Polytechnique de Paris');
+    expect(render('/', '/', <Home />)).toContain('href="/apply-direct"');
   });
 
   it('shows a home page tile for the under-€1,000 fee guide', () => {
