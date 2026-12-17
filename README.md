@@ -287,7 +287,7 @@ From that, the agent read the course slides, compared the repository with the re
 | | |
 | --- | --- |
 | Works | All 8 sections; search and filters; 35 scholarships, 214 hand-picked + ~1,200 catalogue programmes, 83 + 369 institutions, 7 guides, 100+ links; contact form; deadline banner; `/api/health` OK |
-| Tests | 285 passing (`npm test`), run in CI on every push |
+| Tests | 292 passing (`npm test`), run in CI on every push |
 | Not yet | Supabase isn't switched on (data comes from JSON); there are no analytics, so I don't know how many students use it yet; the guides are English-only |
 
 **Next steps, in order:**

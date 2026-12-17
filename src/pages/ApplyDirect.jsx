@@ -5,8 +5,8 @@ import EmptyState from '../components/EmptyState';
 import { SearchBox, Select, Pager } from '../components/ListControls';
 import { External, Pin, Info } from '../components/Icons';
 import { useListParams } from '../lib/useListParams';
-import { matches, unique } from '../lib/useFilters';
-import { STATUS, status, isClosed, nextDeadline, sortForStudents, daysLeft } from '../lib/applyDirect';
+import { unique } from '../lib/useFilters';
+import { STATUS, status, isClosed, nextDeadline, sortForStudents, daysLeft, matchesQuery } from '../lib/applyDirect';
 import data from '../data/direct-apply.json';
 
 const PAGE = 20;
@@ -61,7 +61,7 @@ export default function ApplyDirect() {
   const { values, set, page } = useListParams(['q', 'when', 'field', 'institution', 'page']);
   const open = useMemo(() => data.programmes.filter(x => !isClosed(x, now)), [now]);
   const list = sortForStudents(open.filter(x =>
-    matches(`${x.title} ${x.field} ${x.institution} ${x.city}`, values.q) &&
+    matchesQuery(x, values.q) &&
     (!values.when || status(x, now) === values.when) &&
     (!values.field || x.field === values.field) &&
     (!values.institution || x.institution === values.institution)

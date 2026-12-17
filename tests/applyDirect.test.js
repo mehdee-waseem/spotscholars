@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { status, isClosed, nextDeadline, sortForStudents } from '../src/lib/applyDirect.js';
+import { status, isClosed, nextDeadline, sortForStudents, matchesQuery } from '../src/lib/applyDirect.js';
 
 const today = '2026-12-17';
 const p = (title, extra) => ({ title, deadlines: [], opens: '', ...extra });
@@ -51,5 +51,40 @@ describe('apply-direct dates', () => {
       p('opens-jan', { opens: '2027-01-14' })
     ];
     expect(sortForStudents(list, today).map(x => x.title)).toEqual(['open-soon', 'open-late', 'opens-jan', 'opens-feb', 'tbc']);
+  });
+});
+
+describe('apply-direct search', () => {
+  const ens = { title: "Master's degree in Advanced Economics", field: 'Social sciences, politics & economics', institution: 'École normale supérieure de Lyon', city: 'Lyon' };
+  const ujm = { title: "Master's degree (M2) in Life Sciences - Sensors", field: 'Sciences, environment & maths', institution: 'Université Jean Monnet Saint-Étienne', city: 'Saint-Etienne' };
+  const ipp = { title: "Master's Degree (M1) in Mathematics", field: 'Sciences, environment & maths', institution: 'Institut Polytechnique de Paris', city: 'Palaiseau' };
+
+  it('matches everything when the search is empty', () => {
+    expect(matchesQuery(ens, '')).toBe(true);
+    expect(matchesQuery(ens, '   ')).toBe(true);
+  });
+  it('finds a university by its short name', () => {
+    expect(matchesQuery(ens, 'ENS')).toBe(true);
+    expect(matchesQuery(ipp, 'IP Paris')).toBe(true);
+    expect(matchesQuery(ujm, 'ujm')).toBe(true);
+  });
+  it('ignores accents and capital letters', () => {
+    expect(matchesQuery(ujm, 'saint etienne')).toBe(true);
+    expect(matchesQuery(ens, 'ecole normale')).toBe(true);
+  });
+  it('needs every word, in any order', () => {
+    expect(matchesQuery(ens, 'lyon economics')).toBe(true);
+    expect(matchesQuery(ens, 'lyon physics')).toBe(false);
+  });
+  it('matches short words only as whole words', () => {
+    expect(matchesQuery(ujm, 'ENS')).toBe(false); // "Sensors" is not ENS
+    expect(matchesQuery(ujm, 'm2')).toBe(true);
+  });
+  it('still finds part of a longer word', () => {
+    expect(matchesQuery(ipp, 'mathem')).toBe(true);
+  });
+  it('finds Artificial Intelligence when you type AI', () => {
+    expect(matchesQuery({ ...ens, title: 'Master in Artificial intelligence' }, 'AI')).toBe(true);
+    expect(matchesQuery(ens, 'AI')).toBe(false);
   });
 });
