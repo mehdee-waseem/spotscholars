@@ -14,7 +14,7 @@ export const LINKS = {
 export const NAV = [
   { to: '/scholarships', label: 'Scholarships' },
   { to: '/programs', label: 'Programs' },
-  { to: '/apply-direct', label: 'Apply directly' },
+  { to: '/apply-direct', label: 'Apply direct', wideOnly: true }, // top bar only from 1280px; always in the mobile menu
   { to: '/universities', label: 'Universities' },
   { to: '/erasmus', label: 'Erasmus+' },
   { to: '/guide/pakistan', label: 'Guides', match: '/guide' },
