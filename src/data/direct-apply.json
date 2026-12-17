@@ -1424,6 +1424,25 @@
    "note": "Joint Master's of Université Grenoble Alpes and Grenoble INP (Ensimag). Apply on the school's own platform (FSA). After you are accepted, use Études en France for the visa."
   },
   {
+   "id": "cf3253",
+   "title": "Master's degree in Artificial Intelligence - Machine Learning and Data Modeling",
+   "institution": "Université Jean Monnet Saint-Étienne",
+   "city": "Saint-Etienne",
+   "level": "Master",
+   "field": "Engineering & computer science",
+   "language": "English",
+   "fee": 3950,
+   "feeNote": "The programme page lists €753 for year 1 and €500 for year 2 (2024 figures). Since 2026–27, non-EU students can be charged up to €3,950 unless they get the university's fee waiver: ask the programme.",
+   "opens": "",
+   "deadlines": [
+    "2027-05-01"
+   ],
+   "rounds": "Applications for 2027–2029 are open. Non-EU deadline: 1 May 2027",
+   "link": "https://mldm.univ-st-etienne.fr/",
+   "apply": "https://international-sciencemasters.univ-st-etienne.fr/login",
+   "note": "Apply on the International Masters platform and choose \"Master MLDM\"."
+  },
+  {
    "id": "cf4031",
    "title": "Master's degree in Computer Science - Data, Agents, Knowledge in Artificial Intelligence",
    "institution": "Université Jean Monnet Saint-Étienne",
@@ -1556,6 +1575,44 @@
    "link": "https://msiam.imag.fr/",
    "apply": "https://relint.imag.fr/MainEn/Admission",
    "note": "Joint Master's of Université Grenoble Alpes and Grenoble INP (Ensimag). Apply on the school's own platform (FSA). After you are accepted, use Études en France for the visa."
+  },
+  {
+   "id": "ensl-computer-science",
+   "title": "Master's degree (M1 & M2) in Computer Science: Concepts and Applications",
+   "institution": "École normale supérieure de Lyon",
+   "city": "Lyon",
+   "level": "Master",
+   "field": "Engineering & computer science",
+   "language": "English",
+   "fee": 3950,
+   "feeNote": "Non-EU rate (French and EU students: €255).",
+   "opens": "2026-11-30",
+   "deadlines": [
+    "2027-01-22"
+   ],
+   "rounds": "30 Nov 2026 – 22 Jan 2027 on CADENS · results 22 Mar 2027",
+   "link": "https://www.ens-lyon.fr/en/studies/academic-programs/masters-2022-2026/computer-science-concepts-and-applications",
+   "apply": "https://www.ens-lyon.fr/en/studies/admissions/application-masters-degrees-non-eu-citizens",
+   "note": "ENS de Lyon Master's are not on Études en France: apply directly on CADENS. English C1 required."
+  },
+  {
+   "id": "ensl-advanced-economics",
+   "title": "Master's degree (M1 & M2) in Advanced Economics",
+   "institution": "École normale supérieure de Lyon",
+   "city": "Lyon",
+   "level": "Master",
+   "field": "Social sciences, politics & economics",
+   "language": "English",
+   "fee": 3950,
+   "feeNote": "Non-EU rate (French and EU students: €255).",
+   "opens": "2026-11-30",
+   "deadlines": [
+    "2027-01-22"
+   ],
+   "rounds": "30 Nov 2026 – 22 Jan 2027 on CADENS · results 22 Mar 2027",
+   "link": "https://www.ens-lyon.fr/en/studies/academic-programs/masters-2022-2026/advanced-economics",
+   "apply": "https://www.ens-lyon.fr/en/studies/admissions/application-masters-degrees-non-eu-citizens",
+   "note": "ENS de Lyon Master's are not on Études en France: apply directly on CADENS. English C1 required."
   },
   {
    "id": "ps-m1-biologie-agrosciences-sciences-du-vegetal-plant",
