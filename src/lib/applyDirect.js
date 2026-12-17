@@ -40,3 +40,26 @@ export function sortForStudents(list, today) {
 }
 
 export const daysLeft = (d, today) => Math.round((new Date(d) - new Date(today)) / 864e5);
+
+// Short names students type for each institution.
+const ALIASES = {
+  'Institut Polytechnique de Paris': 'IP Paris IPP Polytechnique',
+  'Université Paris-Saclay': 'Saclay UPSaclay',
+  'Université Jean Monnet Saint-Étienne': 'UJM',
+  'École Centrale de Lyon': 'ECL Centrale Lyon',
+  'Université Bretagne Sud': 'UBS',
+  'Grenoble INP - UGA': 'Ensimag Université Grenoble Alpes',
+  'École normale supérieure de Lyon': 'ENS ENSL'
+};
+const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const words = s => fold(s).split(/[^a-z0-9]+/).filter(Boolean);
+
+// Every word of the search must appear. Words of 1–3 letters (ENS, AI, M2) must match a whole word.
+export function matchesQuery(x, query) {
+  const wanted = words(query || '');
+  if (!wanted.length) return true;
+  let text = fold(`${x.title} ${x.field} ${x.institution} ${x.city} ${ALIASES[x.institution] || ''}`);
+  if (text.includes('artificial intelligence')) text += ' ai';
+  const tokens = new Set(words(text));
+  return wanted.every(w => (w.length <= 3 ? tokens.has(w) : text.includes(w)));
+}
